@@ -397,6 +397,19 @@ app.addEventListener('error',e=>{const t=e.target;if(!t||t.tagName!=='IMG'||!t.c
 /* ---------- boot ---------- */
 fetch('data.json?v=5',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{if(!Array.isArray(j)||!j.length)throw new Error('empty');DATA=j;prep();loadCfg();home()})
  .catch(()=>{app.innerHTML='<p class="note">تعذّر تحميل data.json — افتح الموقع عبر GitHub Pages أو خادم محلي.</p>'});
+
+/* auto-fit: open pin text always fully inside its box */
+(function(){let busy=false,t=null;
+function fit(){if(busy)return;busy=true;
+ document.querySelectorAll('.pin.open').forEach(p=>{if(p.classList.contains('peek'))return;
+  p.style.fontSize='';p.style.overflow='hidden';p.style.padding='0 .4cqw';
+  let fs=parseFloat(getComputedStyle(p).fontSize)||12;
+  while(fs>3&&(p.scrollWidth>p.clientWidth+0.5||p.scrollHeight>p.clientHeight+0.5)){fs-=0.4;p.style.fontSize=fs+'px'}});
+ busy=false}
+function q(){clearTimeout(t);t=setTimeout(()=>requestAnimationFrame(fit),30)}
+new MutationObserver(q).observe(app,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+addEventListener('resize',q);
+document.addEventListener('load',q,true);q()})();
 </script>
 </body>
 </html>
