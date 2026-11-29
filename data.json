@@ -1,0 +1,4543 @@
+[
+ {
+  "id": "resp",
+  "en": "Lungs, trachea & diaphragm",
+  "ar": "الرئتان والقصبة والحجاب الحاجز",
+  "pages": [
+   {
+    "img": "images/p02.webp",
+    "page": 2,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Apex of the Left lung",
+      "alt": [],
+      "x": 54.69,
+      "y": 25.47,
+      "w": 26.25,
+      "h": 2.2
+     },
+     {
+      "n": 2,
+      "name": "Apex of the Right lung",
+      "alt": [],
+      "x": 11.44,
+      "y": 26.74,
+      "w": 27.94,
+      "h": 2.25
+     },
+     {
+      "n": 3,
+      "name": "superior lobe of Left lung",
+      "alt": [],
+      "x": 65.25,
+      "y": 37.66,
+      "w": 33.38,
+      "h": 2.3
+     },
+     {
+      "n": 4,
+      "name": "Superior lobe of Right lung)",
+      "alt": [],
+      "x": 7.69,
+      "y": 38.88,
+      "w": 36.0,
+      "h": 2.35
+     },
+     {
+      "n": 5,
+      "name": "Horizontal Fissure of Right lung",
+      "alt": [],
+      "x": 1.12,
+      "y": 47.89,
+      "w": 40.19,
+      "h": 2.2
+     },
+     {
+      "n": 6,
+      "name": "Cardiac Notch",
+      "alt": [],
+      "x": 74.94,
+      "y": 50.8,
+      "w": 22.88,
+      "h": 2.53
+     },
+     {
+      "n": 7,
+      "name": "Middle lobe of Right lung",
+      "alt": [],
+      "x": 2.56,
+      "y": 61.07,
+      "w": 30.25,
+      "h": 2.11
+     },
+     {
+      "n": 8,
+      "name": "Inferior lobe of Left lung",
+      "alt": [],
+      "x": 70.94,
+      "y": 65.24,
+      "w": 27.94,
+      "h": 2.02
+     },
+     {
+      "n": 9,
+      "name": "Oblique Fissure of Left lung",
+      "alt": [],
+      "x": 66.19,
+      "y": 77.67,
+      "w": 32.94,
+      "h": 2.11
+     },
+     {
+      "n": 10,
+      "name": "Inferior lobe of Right lung",
+      "alt": [],
+      "x": 2.12,
+      "y": 80.16,
+      "w": 31.5,
+      "h": 2.11
+     },
+     {
+      "n": 11,
+      "name": "Oblique Fissure of Right lung",
+      "alt": [],
+      "x": 21.56,
+      "y": 85.08,
+      "w": 34.56,
+      "h": 2.06
+     },
+     {
+      "n": 12,
+      "name": "Lingula",
+      "alt": [],
+      "x": 67.5,
+      "y": 85.41,
+      "w": 10.44,
+      "h": 2.16
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p03.webp",
+    "page": 3,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Superior lobe of Right lung )",
+      "alt": [],
+      "x": 1.69,
+      "y": 41.24,
+      "w": 36.31,
+      "h": 2.12
+     },
+     {
+      "n": 2,
+      "name": "Cardiac Notch",
+      "alt": [],
+      "x": 46.12,
+      "y": 48.61,
+      "w": 17.69,
+      "h": 1.94
+     },
+     {
+      "n": 3,
+      "name": "Superior lobe of Left lung",
+      "alt": [],
+      "x": 67.0,
+      "y": 48.65,
+      "w": 31.94,
+      "h": 2.03
+     },
+     {
+      "n": 4,
+      "name": "Horizontal Fissure of Right lung)",
+      "alt": [],
+      "x": 1.25,
+      "y": 58.9,
+      "w": 40.12,
+      "h": 2.03
+     },
+     {
+      "n": 5,
+      "name": "Oblique Fissure of Left lung",
+      "alt": [],
+      "x": 60.75,
+      "y": 66.98,
+      "w": 36.62,
+      "h": 2.12
+     },
+     {
+      "n": 6,
+      "name": "Middle lobe of Right lung",
+      "alt": [],
+      "x": 21.56,
+      "y": 73.33,
+      "w": 29.69,
+      "h": 1.9
+     },
+     {
+      "n": 7,
+      "name": "Lingula",
+      "alt": [],
+      "x": 50.81,
+      "y": 76.69,
+      "w": 11.88,
+      "h": 2.21
+     },
+     {
+      "n": 8,
+      "name": "Inferior lobe of Left lung",
+      "alt": [],
+      "x": 61.19,
+      "y": 80.49,
+      "w": 30.94,
+      "h": 2.03
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p04.webp",
+    "page": 4,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Trachea",
+      "alt": [],
+      "x": 68.12,
+      "y": 28.43,
+      "w": 12.69,
+      "h": 2.3
+     },
+     {
+      "n": 2,
+      "name": "Right Superior Lobar Bronchus",
+      "alt": [],
+      "x": 2.88,
+      "y": 31.35,
+      "w": 41.0,
+      "h": 2.12
+     },
+     {
+      "n": 3,
+      "name": "Right Main Bronchus",
+      "alt": [],
+      "x": 28.06,
+      "y": 35.19,
+      "w": 23.69,
+      "h": 1.81
+     },
+     {
+      "n": 4,
+      "name": "Left Main Bronchus",
+      "alt": [],
+      "x": 64.44,
+      "y": 39.65,
+      "w": 23.19,
+      "h": 1.85
+     },
+     {
+      "n": 5,
+      "name": "Right Middle Lobar Bronchus",
+      "alt": [],
+      "x": 1.88,
+      "y": 47.59,
+      "w": 38.75,
+      "h": 2.12
+     },
+     {
+      "n": 6,
+      "name": "Carina (Bifurcation of Trachea)",
+      "alt": [
+       "Carina",
+       "Bifurcation of Trachea"
+      ],
+      "x": 46.69,
+      "y": 59.43,
+      "w": 12.88,
+      "h": 4.55
+     },
+     {
+      "n": 7,
+      "name": "Right pulmonary ligament",
+      "alt": [],
+      "x": 27.56,
+      "y": 66.45,
+      "w": 33.62,
+      "h": 2.03
+     },
+     {
+      "n": 8,
+      "name": "Left pulmonary ligament",
+      "alt": [],
+      "x": 63.5,
+      "y": 66.49,
+      "w": 32.69,
+      "h": 2.12
+     },
+     {
+      "n": 9,
+      "name": "Right Inferior Lobar Bronchus",
+      "alt": [],
+      "x": 6.38,
+      "y": 73.6,
+      "w": 39.94,
+      "h": 2.12
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p05.webp",
+    "page": 5,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Aortic Arch",
+      "alt": [],
+      "x": 22.44,
+      "y": 20.31,
+      "w": 19.12,
+      "h": 2.47
+     },
+     {
+      "n": 2,
+      "name": "Azygos Arch",
+      "alt": [],
+      "x": 3.25,
+      "y": 23.71,
+      "w": 19.19,
+      "h": 2.38
+     },
+     {
+      "n": 3,
+      "name": "Left pulmonary artery",
+      "alt": [],
+      "x": 34.56,
+      "y": 27.24,
+      "w": 40.12,
+      "h": 2.91
+     },
+     {
+      "n": 4,
+      "name": "Superior Left pulmonary vein",
+      "alt": [],
+      "x": 49.06,
+      "y": 45.08,
+      "w": 46.69,
+      "h": 2.6
+     },
+     {
+      "n": 5,
+      "name": "Inferior Left pulmonary vein",
+      "alt": [],
+      "x": 50.44,
+      "y": 52.76,
+      "w": 45.31,
+      "h": 2.52
+     },
+     {
+      "n": 6,
+      "name": "Esophagus",
+      "alt": [],
+      "x": 2.0,
+      "y": 64.24,
+      "w": 17.12,
+      "h": 2.47
+     },
+     {
+      "n": 7,
+      "name": "Descending Thoracic Aorta",
+      "alt": [],
+      "x": 9.19,
+      "y": 69.54,
+      "w": 42.56,
+      "h": 2.56
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p06.webp",
+    "page": 6,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Central Tendon of Diaphragm",
+      "alt": [],
+      "x": 3.0,
+      "y": 41.68,
+      "w": 41.81,
+      "h": 2.25
+     },
+     {
+      "n": 2,
+      "name": "Caval Opening",
+      "alt": [],
+      "x": 54.31,
+      "y": 41.15,
+      "w": 22.19,
+      "h": 2.34
+     },
+     {
+      "n": 3,
+      "name": "Right Crus of Diaphragm",
+      "alt": [],
+      "x": 61.88,
+      "y": 48.87,
+      "w": 34.62,
+      "h": 2.21
+     },
+     {
+      "n": 4,
+      "name": "Abdominal Esophagus",
+      "alt": [],
+      "x": 62.5,
+      "y": 56.64,
+      "w": 31.81,
+      "h": 2.25
+     },
+     {
+      "n": 5,
+      "name": "Left Dome of Diaphragm",
+      "alt": [],
+      "x": 68.88,
+      "y": 66.49,
+      "w": 30.63,
+      "h": 1.99
+     },
+     {
+      "n": 6,
+      "name": "Right Dome of Diaphragm",
+      "alt": [],
+      "x": 0.0,
+      "y": 78.37,
+      "w": 35.25,
+      "h": 2.12
+     },
+     {
+      "n": 7,
+      "name": "Inferior phrenic Artery",
+      "alt": [],
+      "x": 4.44,
+      "y": 85.39,
+      "w": 30.25,
+      "h": 2.03
+     },
+     {
+      "n": 8,
+      "name": "Celiac Trunk",
+      "alt": [],
+      "x": 58.31,
+      "y": 85.39,
+      "w": 17.5,
+      "h": 2.12
+     },
+     {
+      "n": 9,
+      "name": "Abdominal Descending Aorta",
+      "alt": [],
+      "x": 30.25,
+      "y": 89.8,
+      "w": 34.75,
+      "h": 1.9
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "en": "Heart",
+  "ar": "القلب",
+  "pages": [
+   {
+    "img": "images/p07.webp",
+    "page": 7,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Arch of Aorta",
+      "alt": [],
+      "x": 65.06,
+      "y": 30.91,
+      "w": 24.75,
+      "h": 2.83
+     },
+     {
+      "n": 2,
+      "name": "Superior Vena Cava",
+      "alt": [
+       "SVC"
+      ],
+      "x": 3.25,
+      "y": 33.55,
+      "w": 30.88,
+      "h": 2.43
+     },
+     {
+      "n": 3,
+      "name": "Pulmonary Trunk",
+      "alt": [],
+      "x": 59.69,
+      "y": 40.31,
+      "w": 35.44,
+      "h": 3.05
+     },
+     {
+      "n": 4,
+      "name": "Ascending Aorta",
+      "alt": [],
+      "x": 4.38,
+      "y": 43.05,
+      "w": 25.56,
+      "h": 2.38
+     },
+     {
+      "n": 5,
+      "name": "Left Auricle",
+      "alt": [],
+      "x": 72.12,
+      "y": 45.96,
+      "w": 22.12,
+      "h": 2.83
+     },
+     {
+      "n": 6,
+      "name": "Right Auricle",
+      "alt": [],
+      "x": 1.75,
+      "y": 50.6,
+      "w": 23.56,
+      "h": 2.69
+     },
+     {
+      "n": 7,
+      "name": "Right Coronary Artery",
+      "alt": [],
+      "x": 1.0,
+      "y": 57.4,
+      "w": 40.0,
+      "h": 2.78
+     },
+     {
+      "n": 8,
+      "name": "Anterior Interventricular Artery",
+      "alt": [],
+      "x": 51.56,
+      "y": 61.24,
+      "w": 47.69,
+      "h": 2.38
+     },
+     {
+      "n": 9,
+      "name": "Anterior Cardiac Veins",
+      "alt": [],
+      "x": 5.44,
+      "y": 72.58,
+      "w": 13.0,
+      "h": 6.14
+     },
+     {
+      "n": 10,
+      "name": "Anterior Interventricular Groove",
+      "alt": [],
+      "x": 49.0,
+      "y": 71.74,
+      "w": 48.44,
+      "h": 2.38
+     },
+     {
+      "n": 11,
+      "name": "Apex of the Heart",
+      "alt": [],
+      "x": 65.5,
+      "y": 81.63,
+      "w": 31.75,
+      "h": 2.83
+     },
+     {
+      "n": 12,
+      "name": "Marginal Branch",
+      "alt": [],
+      "x": 22.06,
+      "y": 82.65,
+      "w": 27.0,
+      "h": 2.47
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p08.webp",
+    "page": 8,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Ligamentum Arteriosum",
+      "alt": [],
+      "x": 52.62,
+      "y": 25.7,
+      "w": 44.19,
+      "h": 2.83
+     },
+     {
+      "n": 2,
+      "name": "Atrioventricular Groove",
+      "alt": [],
+      "x": 3.81,
+      "y": 66.23,
+      "w": 39.62,
+      "h": 2.6
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p09.webp",
+    "page": 9,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Crista Terminalis",
+      "alt": [],
+      "x": 59.44,
+      "y": 38.19,
+      "w": 34.31,
+      "h": 3.05
+     },
+     {
+      "n": 2,
+      "name": "Pectinate Muscle",
+      "alt": [],
+      "x": 4.62,
+      "y": 56.78,
+      "w": 35.56,
+      "h": 3.18
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p10.webp",
+    "page": 10,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Pulmonary Valve",
+      "alt": [],
+      "x": 27.56,
+      "y": 25.39,
+      "w": 21.88,
+      "h": 1.99
+     },
+     {
+      "n": 2,
+      "name": "Right Coronary Artery )",
+      "alt": [],
+      "x": 56.25,
+      "y": 27.68,
+      "w": 25.56,
+      "h": 1.85
+     },
+     {
+      "n": 3,
+      "name": "Anterior Interventricular Artery",
+      "alt": [],
+      "x": 0.0,
+      "y": 29.98,
+      "w": 36.38,
+      "h": 1.77
+     },
+     {
+      "n": 4,
+      "name": "Superior Vena Cava )",
+      "alt": [
+       "SVC"
+      ],
+      "x": 71.94,
+      "y": 35.23,
+      "w": 24.19,
+      "h": 2.03
+     },
+     {
+      "n": 5,
+      "name": "Aortic Valve",
+      "alt": [],
+      "x": 62.25,
+      "y": 39.78,
+      "w": 17.88,
+      "h": 2.25
+     },
+     {
+      "n": 6,
+      "name": "Left Coronary Artery",
+      "alt": [],
+      "x": 26.75,
+      "y": 57.75,
+      "w": 28.25,
+      "h": 2.08
+     },
+     {
+      "n": 7,
+      "name": "Circumflex Branch of Left Coronary Artery",
+      "alt": [],
+      "x": 0.0,
+      "y": 68.7,
+      "w": 54.5,
+      "h": 2.08
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p11.webp",
+    "page": 11,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Brachiocephalic Trunk",
+      "alt": [],
+      "x": 47.31,
+      "y": 17.35,
+      "w": 26.0,
+      "h": 1.81
+     },
+     {
+      "n": 2,
+      "name": "Left Common Carotid Artery",
+      "alt": [],
+      "x": 15.06,
+      "y": 26.62,
+      "w": 37.69,
+      "h": 2.08
+     },
+     {
+      "n": 3,
+      "name": "Left Subclavian Artery",
+      "alt": [],
+      "x": 6.06,
+      "y": 33.69,
+      "w": 30.5,
+      "h": 2.12
+     },
+     {
+      "n": 4,
+      "name": "Azygos Vein",
+      "alt": [],
+      "x": 77.06,
+      "y": 37.53,
+      "w": 14.94,
+      "h": 1.94
+     },
+     {
+      "n": 5,
+      "name": "Left Pulmonary Artery",
+      "alt": [],
+      "x": 1.44,
+      "y": 42.96,
+      "w": 33.19,
+      "h": 2.34
+     },
+     {
+      "n": 6,
+      "name": "Superior vena Cava",
+      "alt": [
+       "SVC"
+      ],
+      "x": 72.44,
+      "y": 45.78,
+      "w": 23.62,
+      "h": 1.99
+     },
+     {
+      "n": 7,
+      "name": "Left Superior pulmonary vein",
+      "alt": [],
+      "x": 2.88,
+      "y": 60.35,
+      "w": 38.69,
+      "h": 2.08
+     },
+     {
+      "n": 8,
+      "name": "Right Superior pulmonary vein",
+      "alt": [],
+      "x": 58.38,
+      "y": 64.86,
+      "w": 40.5,
+      "h": 2.08
+     },
+     {
+      "n": 9,
+      "name": "Right Pulmonary Artery",
+      "alt": [],
+      "x": 32.44,
+      "y": 67.86,
+      "w": 35.31,
+      "h": 2.25
+     },
+     {
+      "n": 10,
+      "name": "Right Inferior pulmonary vein",
+      "alt": [],
+      "x": 58.19,
+      "y": 76.07,
+      "w": 39.38,
+      "h": 2.21
+     },
+     {
+      "n": 11,
+      "name": "Left Inferior pulmonary vein",
+      "alt": [],
+      "x": 1.5,
+      "y": 78.06,
+      "w": 37.56,
+      "h": 2.08
+     },
+     {
+      "n": 12,
+      "name": "Left Atrium",
+      "alt": [],
+      "x": 37.94,
+      "y": 85.47,
+      "w": 17.5,
+      "h": 2.21
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p12.webp",
+    "page": 12,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Circumflex Branch of Left Coronary Artery",
+      "alt": [],
+      "x": 5.88,
+      "y": 59.96,
+      "w": 52.12,
+      "h": 1.94
+     },
+     {
+      "n": 2,
+      "name": "Left Atrium",
+      "alt": [],
+      "x": 59.5,
+      "y": 74.53,
+      "w": 15.5,
+      "h": 2.08
+     },
+     {
+      "n": 3,
+      "name": "Coronary Sinus",
+      "alt": [],
+      "x": 30.44,
+      "y": 76.6,
+      "w": 17.5,
+      "h": 1.72
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p13.webp",
+    "page": 13,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Left Atrium",
+      "alt": [],
+      "x": 40.38,
+      "y": 24.19,
+      "w": 15.94,
+      "h": 2.03
+     },
+     {
+      "n": 2,
+      "name": "Fossa Ovalis",
+      "alt": [],
+      "x": 11.44,
+      "y": 37.92,
+      "w": 15.12,
+      "h": 1.85
+     },
+     {
+      "n": 3,
+      "name": "Interatrial septum",
+      "alt": [],
+      "x": 27.75,
+      "y": 37.4,
+      "w": 22.12,
+      "h": 1.85
+     },
+     {
+      "n": 4,
+      "name": "Right Atrium",
+      "alt": [],
+      "x": 0.75,
+      "y": 40.93,
+      "w": 15.12,
+      "h": 1.77
+     },
+     {
+      "n": 5,
+      "name": "Interventricular septum (Membranous part)",
+      "alt": [],
+      "x": 44.69,
+      "y": 41.55,
+      "w": 52.31,
+      "h": 1.99
+     },
+     {
+      "n": 6,
+      "name": "Ty Coronary sinus opening",
+      "alt": [],
+      "x": 1.38,
+      "y": 52.05,
+      "w": 26.75,
+      "h": 1.77
+     },
+     {
+      "n": 7,
+      "name": "Bicuspid Valve (Mitral Valve)",
+      "alt": [
+       "Bicuspid Valve",
+       "Mitral Valve"
+      ],
+      "x": 67.5,
+      "y": 51.57,
+      "w": 28.75,
+      "h": 1.72
+     },
+     {
+      "n": 8,
+      "name": "Chordae Tendineae",
+      "alt": [],
+      "x": 79.5,
+      "y": 58.32,
+      "w": 20.0,
+      "h": 1.63
+     },
+     {
+      "n": 9,
+      "name": "Papillary Muscle",
+      "alt": [],
+      "x": 74.38,
+      "y": 62.69,
+      "w": 19.06,
+      "h": 1.81
+     },
+     {
+      "n": 10,
+      "name": "Tricuspid Valve",
+      "alt": [
+       "right atrioventricular valve"
+      ],
+      "x": 5.94,
+      "y": 70.02,
+      "w": 19.81,
+      "h": 1.99
+     },
+     {
+      "n": 11,
+      "name": "Papillary Muscle",
+      "alt": [],
+      "x": 19.94,
+      "y": 80.18,
+      "w": 19.06,
+      "h": 1.81
+     },
+     {
+      "n": 12,
+      "name": "Moderator Band",
+      "alt": [],
+      "x": 44.25,
+      "y": 80.88,
+      "w": 20.69,
+      "h": 1.94
+     },
+     {
+      "n": 13,
+      "name": "Interventricular septum (Muscular part)",
+      "alt": [],
+      "x": 41.56,
+      "y": 85.74,
+      "w": 56.19,
+      "h": 2.6
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p14.webp",
+    "page": 14,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Atrioventricular Orifice",
+      "alt": [],
+      "x": 8.44,
+      "y": 34.36,
+      "w": 35.31,
+      "h": 2.48
+     }
+    ],
+    "masks": [
+     {
+      "x": 37.99,
+      "y": 17.02,
+      "w": 10.69,
+      "h": 1.36
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "thorax",
+  "en": "Thoracic cavity model",
+  "ar": "مجسم تجويف الصدر والمنصف",
+  "pages": [
+   {
+    "img": "images/p15.webp",
+    "page": 15,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Right Common Carotid Artery",
+      "alt": [],
+      "x": 17.12,
+      "y": 23.58,
+      "w": 30.38,
+      "h": 1.63
+     },
+     {
+      "n": 2,
+      "name": "Right Internal Jugular Vein",
+      "alt": [],
+      "x": 6.5,
+      "y": 28.48,
+      "w": 29.69,
+      "h": 1.72
+     },
+     {
+      "n": 3,
+      "name": "Esophagus",
+      "alt": [
+       "oesophagus"
+      ],
+      "x": 39.19,
+      "y": 28.08,
+      "w": 14.37,
+      "h": 2.03
+     },
+     {
+      "n": 4,
+      "name": "Left Common Carotid Artery",
+      "alt": [],
+      "x": 50.38,
+      "y": 31.08,
+      "w": 28.75,
+      "h": 1.63
+     },
+     {
+      "n": 5,
+      "name": "Trachea",
+      "alt": [],
+      "x": 19.0,
+      "y": 38.63,
+      "w": 9.81,
+      "h": 1.72
+     },
+     {
+      "n": 6,
+      "name": "Right Subclavian Artery",
+      "alt": [],
+      "x": 0.56,
+      "y": 41.63,
+      "w": 24.94,
+      "h": 1.63
+     },
+     {
+      "n": 7,
+      "name": "Left Internal Jugular Vein",
+      "alt": [],
+      "x": 64.31,
+      "y": 41.68,
+      "w": 28.31,
+      "h": 1.77
+     },
+     {
+      "n": 8,
+      "name": "Left Subclavian Artery",
+      "alt": [],
+      "x": 64.5,
+      "y": 45.74,
+      "w": 23.5,
+      "h": 1.68
+     },
+     {
+      "n": 9,
+      "name": "Left Subclavian Vein",
+      "alt": [],
+      "x": 65.44,
+      "y": 48.21,
+      "w": 21.5,
+      "h": 1.68
+     },
+     {
+      "n": 10,
+      "name": "Right Subclavian Vein",
+      "alt": [],
+      "x": 4.5,
+      "y": 53.69,
+      "w": 22.88,
+      "h": 1.63
+     },
+     {
+      "n": 11,
+      "name": "Thymus Gland",
+      "alt": [],
+      "x": 58.94,
+      "y": 55.89,
+      "w": 18.44,
+      "h": 1.99
+     },
+     {
+      "n": 12,
+      "name": "Thoracic Fat",
+      "alt": [],
+      "x": 72.0,
+      "y": 67.28,
+      "w": 14.56,
+      "h": 1.81
+     },
+     {
+      "n": 13,
+      "name": "Right Dome of Diaphragm",
+      "alt": [],
+      "x": 3.81,
+      "y": 76.11,
+      "w": 28.69,
+      "h": 1.77
+     },
+     {
+      "n": 14,
+      "name": "Left Dome of Diaphragm",
+      "alt": [],
+      "x": 55.19,
+      "y": 78.23,
+      "w": 27.19,
+      "h": 1.77
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p16.webp",
+    "page": 16,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Right Lymphatic Duct",
+      "alt": [],
+      "x": 7.19,
+      "y": 31.96,
+      "w": 27.56,
+      "h": 1.99
+     },
+     {
+      "n": 2,
+      "name": "Right Vagu s Nerve",
+      "alt": [],
+      "x": 28.56,
+      "y": 41.63,
+      "w": 22.69,
+      "h": 1.9
+     },
+     {
+      "n": 3,
+      "name": "Arch of Azygos",
+      "alt": [],
+      "x": 14.81,
+      "y": 44.28,
+      "w": 16.56,
+      "h": 1.77
+     },
+     {
+      "n": 4,
+      "name": "Right Phrenic Nerve",
+      "alt": [],
+      "x": 67.75,
+      "y": 44.46,
+      "w": 24.69,
+      "h": 1.9
+     },
+     {
+      "n": 5,
+      "name": "Right Main Bronchus",
+      "alt": [],
+      "x": 71.06,
+      "y": 49.32,
+      "w": 22.19,
+      "h": 1.68
+     },
+     {
+      "n": 6,
+      "name": "Right Sympathetic Trunk (Chain)",
+      "alt": [
+       "Right Sympathetic Trunk",
+       "Chain"
+      ],
+      "x": 1.94,
+      "y": 51.61,
+      "w": 36.31,
+      "h": 1.77
+     },
+     {
+      "n": 7,
+      "name": "Right Pulmonary Artery",
+      "alt": [],
+      "x": 71.25,
+      "y": 52.94,
+      "w": 27.25,
+      "h": 4.15
+     },
+     {
+      "n": 8,
+      "name": "Thoracic Duct",
+      "alt": [],
+      "x": 12.06,
+      "y": 55.67,
+      "w": 17.44,
+      "h": 1.85
+     },
+     {
+      "n": 9,
+      "name": "Azygos Vein",
+      "alt": [],
+      "x": 12.12,
+      "y": 59.25,
+      "w": 15.12,
+      "h": 1.9
+     },
+     {
+      "n": 10,
+      "name": "Inferior Vena Cava",
+      "alt": [
+       "IVC"
+      ],
+      "x": 6.5,
+      "y": 62.91,
+      "w": 21.69,
+      "h": 1.85
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p17.webp",
+    "page": 17,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Left Phrenic Nerve",
+      "alt": [],
+      "x": 2.62,
+      "y": 45.78,
+      "w": 24.19,
+      "h": 1.99
+     },
+     {
+      "n": 2,
+      "name": "Left Vagus Nerve",
+      "alt": [],
+      "x": 37.62,
+      "y": 45.52,
+      "w": 22.0,
+      "h": 2.03
+     },
+     {
+      "n": 3,
+      "name": "Left S pathetic Trunk",
+      "alt": [],
+      "x": 50.31,
+      "y": 51.13,
+      "w": 33.19,
+      "h": 2.21
+     },
+     {
+      "n": 4,
+      "name": "Descending Thoracic Aorta",
+      "alt": [],
+      "x": 49.12,
+      "y": 54.83,
+      "w": 35.0,
+      "h": 2.03
+     },
+     {
+      "n": 5,
+      "name": "Left Pulmonary Artery",
+      "alt": [],
+      "x": 53.12,
+      "y": 57.53,
+      "w": 29.5,
+      "h": 1.99
+     },
+     {
+      "n": 6,
+      "name": "Superior Hemiazygus",
+      "alt": [],
+      "x": 52.19,
+      "y": 61.32,
+      "w": 30.56,
+      "h": 2.21
+     },
+     {
+      "n": 7,
+      "name": "Left Main Bronchus",
+      "alt": [],
+      "x": 3.5,
+      "y": 66.23,
+      "w": 19.19,
+      "h": 1.59
+     },
+     {
+      "n": 8,
+      "name": "Inferior Hemiazygus",
+      "alt": [],
+      "x": 51.62,
+      "y": 68.34,
+      "w": 29.44,
+      "h": 2.3
+     },
+     {
+      "n": 9,
+      "name": "Left Superior Pulmonary Vein",
+      "alt": [],
+      "x": 0.75,
+      "y": 70.73,
+      "w": 27.44,
+      "h": 1.55
+     },
+     {
+      "n": 10,
+      "name": "Left Inferior Pulmonary Vein",
+      "alt": [],
+      "x": 14.25,
+      "y": 75.72,
+      "w": 28.88,
+      "h": 1.81
+     },
+     {
+      "n": 11,
+      "name": "Left Dome of Diaphragm",
+      "alt": [],
+      "x": 60.44,
+      "y": 80.53,
+      "w": 30.56,
+      "h": 1.99
+     }
+    ],
+    "masks": [
+     {
+      "x": 13.56,
+      "y": 11.79,
+      "w": 18.81,
+      "h": 2.03
+     },
+     {
+      "x": 13.69,
+      "y": 15.67,
+      "w": 18.69,
+      "h": 2.21
+     },
+     {
+      "x": 39,
+      "y": 2.8,
+      "w": 39,
+      "h": 3.2
+     },
+     {
+      "x": 39,
+      "y": 7.4,
+      "w": 39,
+      "h": 3.4
+     }
+    ]
+   },
+   {
+    "img": "images/p18.webp",
+    "page": 18,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Thoracic Duct",
+      "alt": [],
+      "x": 69.31,
+      "y": 13.99,
+      "w": 21.0,
+      "h": 2.68
+     },
+     {
+      "n": 2,
+      "name": "Right Lymphatic Duct",
+      "alt": [],
+      "x": 1.38,
+      "y": 17.93,
+      "w": 28.25,
+      "h": 2.47
+     },
+     {
+      "n": 3,
+      "name": "Left Brachiocephalic vein",
+      "alt": [],
+      "x": 63.62,
+      "y": 35.23,
+      "w": 29.94,
+      "h": 2.31
+     },
+     {
+      "n": 4,
+      "name": "Right Brachiocephalic vein",
+      "alt": [],
+      "x": 1.94,
+      "y": 36.38,
+      "w": 30.56,
+      "h": 2.21
+     },
+     {
+      "n": 5,
+      "name": "Superior vena cava",
+      "alt": [
+       "SVC"
+      ],
+      "x": 4.88,
+      "y": 43.38,
+      "w": 22.88,
+      "h": 2.26
+     },
+     {
+      "n": 6,
+      "name": "Arch of Aorta",
+      "alt": [],
+      "x": 70.19,
+      "y": 43.06,
+      "w": 18.62,
+      "h": 2.58
+     },
+     {
+      "n": 7,
+      "name": "Ascending Aorta",
+      "alt": [],
+      "x": 9.88,
+      "y": 49.47,
+      "w": 22.25,
+      "h": 2.47
+     }
+    ],
+    "masks": [
+     {
+      "x": 31.88,
+      "y": 72.19,
+      "w": 5.19,
+      "h": 2.16
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "torso",
+  "en": "Torso & posterior abdominal wall",
+  "ar": "الجذع وجدار البطن الخلفي",
+  "pages": [
+   {
+    "img": "images/p19.webp",
+    "page": 19,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Diaphragm",
+      "alt": [],
+      "x": 1.94,
+      "y": 42.3,
+      "w": 15.31,
+      "h": 2.03
+     },
+     {
+      "n": 2,
+      "name": "Left Suprarenal gland",
+      "alt": [
+       "left adrenal gland"
+      ],
+      "x": 63.56,
+      "y": 45.12,
+      "w": 28.94,
+      "h": 2.12
+     },
+     {
+      "n": 3,
+      "name": "Left Kidney",
+      "alt": [],
+      "x": 69.69,
+      "y": 52.1,
+      "w": 14.81,
+      "h": 1.94
+     },
+     {
+      "n": 4,
+      "name": "Right Quadratus Lumborum Muscle",
+      "alt": [],
+      "x": 55.31,
+      "y": 60.04,
+      "w": 39.62,
+      "h": 1.72
+     },
+     {
+      "n": 5,
+      "name": "Right Transversus Abdominus Muscle",
+      "alt": [],
+      "x": 2.31,
+      "y": 63.4,
+      "w": 39.38,
+      "h": 1.72
+     },
+     {
+      "n": 6,
+      "name": "Left Iliac spine",
+      "alt": [],
+      "x": 69.5,
+      "y": 63.58,
+      "w": 18.62,
+      "h": 1.94
+     },
+     {
+      "n": 7,
+      "name": "Right and Left Psoas Major Muscles",
+      "alt": [],
+      "x": 59.25,
+      "y": 74.53,
+      "w": 37.38,
+      "h": 1.72
+     },
+     {
+      "n": 8,
+      "name": "Right Iliacus muscle",
+      "alt": [],
+      "x": 3.69,
+      "y": 76.69,
+      "w": 30.12,
+      "h": 2.47
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p20.webp",
+    "page": 20,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Thoracic Duct",
+      "alt": [],
+      "x": 63.81,
+      "y": 32.36,
+      "w": 18.06,
+      "h": 1.94
+     },
+     {
+      "n": 2,
+      "name": "Right Lymphatic Duct",
+      "alt": [],
+      "x": 4.56,
+      "y": 32.98,
+      "w": 26.56,
+      "h": 1.9
+     },
+     {
+      "n": 3,
+      "name": "Arch of azygos",
+      "alt": [],
+      "x": 7.5,
+      "y": 54.88,
+      "w": 20.12,
+      "h": 2.21
+     },
+     {
+      "n": 4,
+      "name": "Left Sympathetic Chain",
+      "alt": [],
+      "x": 66.81,
+      "y": 57.62,
+      "w": 23.81,
+      "h": 1.59
+     },
+     {
+      "n": 5,
+      "name": "Intercostal vein, Artery, Nerve",
+      "alt": [],
+      "x": 2.69,
+      "y": 63.75,
+      "w": 29.0,
+      "h": 1.59
+     },
+     {
+      "n": 6,
+      "name": "Thoracic Duct",
+      "alt": [],
+      "x": 65.62,
+      "y": 64.72,
+      "w": 18.12,
+      "h": 1.94
+     },
+     {
+      "n": 7,
+      "name": "Azygos vein",
+      "alt": [],
+      "x": 6.81,
+      "y": 66.75,
+      "w": 17.62,
+      "h": 2.3
+     },
+     {
+      "n": 8,
+      "name": "Superior Hemiazygus vein",
+      "alt": [],
+      "x": 60.81,
+      "y": 70.07,
+      "w": 32.5,
+      "h": 2.03
+     },
+     {
+      "n": 9,
+      "name": "Caval Opening",
+      "alt": [],
+      "x": 7.56,
+      "y": 73.38,
+      "w": 19.62,
+      "h": 2.12
+     },
+     {
+      "n": 10,
+      "name": "Inferior Hemiazygus vein",
+      "alt": [],
+      "x": 61.5,
+      "y": 77.88,
+      "w": 31.56,
+      "h": 1.94
+     },
+     {
+      "n": 11,
+      "name": "Central Tendon of Diaphragm",
+      "alt": [],
+      "x": 59.19,
+      "y": 90.6,
+      "w": 38.0,
+      "h": 2.16
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p21.webp",
+    "page": 21,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Aortic Opening of Diaphragm",
+      "alt": [],
+      "x": 31.56,
+      "y": 25.25,
+      "w": 38.12,
+      "h": 2.08
+     },
+     {
+      "n": 2,
+      "name": "Inferior Vena Cava",
+      "alt": [
+       "IVC"
+      ],
+      "x": 19.06,
+      "y": 28.87,
+      "w": 22.69,
+      "h": 1.99
+     },
+     {
+      "n": 3,
+      "name": "Celiac Trunk",
+      "alt": [],
+      "x": 60.75,
+      "y": 35.32,
+      "w": 13.25,
+      "h": 1.63
+     },
+     {
+      "n": 4,
+      "name": "Superior Mesenteric Artery",
+      "alt": [],
+      "x": 60.81,
+      "y": 39.25,
+      "w": 26.44,
+      "h": 1.63
+     },
+     {
+      "n": 5,
+      "name": "Left Renal vein",
+      "alt": [],
+      "x": 4.38,
+      "y": 40.04,
+      "w": 20.12,
+      "h": 2.12
+     },
+     {
+      "n": 6,
+      "name": "Right Renal vein 1",
+      "alt": [],
+      "x": 2.38,
+      "y": 43.09,
+      "w": 21.94,
+      "h": 2.08
+     },
+     {
+      "n": 7,
+      "name": "Left Gonadal Vein)",
+      "alt": [],
+      "x": 69.12,
+      "y": 44.99,
+      "w": 21.69,
+      "h": 1.9
+     },
+     {
+      "n": 8,
+      "name": "Right Gonadal Artery",
+      "alt": [],
+      "x": 1.44,
+      "y": 46.36,
+      "w": 25.75,
+      "h": 1.94
+     },
+     {
+      "n": 9,
+      "name": "Left Gonadal Artery",
+      "alt": [],
+      "x": 69.56,
+      "y": 47.95,
+      "w": 24.12,
+      "h": 1.9
+     },
+     {
+      "n": 10,
+      "name": "Inferior Mesenteric Artery",
+      "alt": [],
+      "x": 69.56,
+      "y": 50.99,
+      "w": 27.75,
+      "h": 1.72
+     },
+     {
+      "n": 11,
+      "name": "Left Ureter",
+      "alt": [],
+      "x": 68.75,
+      "y": 55.45,
+      "w": 14.44,
+      "h": 1.94
+     },
+     {
+      "n": 12,
+      "name": "Right common iliac artery",
+      "alt": [],
+      "x": 2.19,
+      "y": 57.7,
+      "w": 27.81,
+      "h": 1.72
+     },
+     {
+      "n": 13,
+      "name": "Left common iliac artery",
+      "alt": [],
+      "x": 68.88,
+      "y": 59.74,
+      "w": 26.31,
+      "h": 1.72
+     },
+     {
+      "n": 14,
+      "name": "Right common iliac vein",
+      "alt": [],
+      "x": 16.94,
+      "y": 74.13,
+      "w": 25.69,
+      "h": 2.03
+     },
+     {
+      "n": 15,
+      "name": "Left common iliac vein",
+      "alt": [],
+      "x": 44.06,
+      "y": 74.35,
+      "w": 24.06,
+      "h": 1.72
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p22.webp",
+    "page": 22,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Left Renal Artery",
+      "alt": [],
+      "x": 47.06,
+      "y": 18.85,
+      "w": 20.88,
+      "h": 1.9
+     },
+     {
+      "n": 2,
+      "name": "Celiac Trunk",
+      "alt": [],
+      "x": 22.56,
+      "y": 24.11,
+      "w": 18.31,
+      "h": 2.6
+     },
+     {
+      "n": 3,
+      "name": "Diaphragm",
+      "alt": [],
+      "x": 75.25,
+      "y": 24.94,
+      "w": 16.44,
+      "h": 2.25
+     },
+     {
+      "n": 4,
+      "name": "Superior Mesenteric Artery",
+      "alt": [],
+      "x": 1.5,
+      "y": 27.51,
+      "w": 31.44,
+      "h": 1.99
+     },
+     {
+      "n": 5,
+      "name": "Transversus Abdominis Muscle",
+      "alt": [],
+      "x": 0.0,
+      "y": 35.98,
+      "w": 34.94,
+      "h": 1.77
+     },
+     {
+      "n": 6,
+      "name": "Descending Abdominal Aorta",
+      "alt": [],
+      "x": 65.81,
+      "y": 37.26,
+      "w": 32.31,
+      "h": 1.81
+     },
+     {
+      "n": 7,
+      "name": "Inferior Mesenteric Artery",
+      "alt": [],
+      "x": 13.25,
+      "y": 40.75,
+      "w": 27.25,
+      "h": 1.72
+     },
+     {
+      "n": 8,
+      "name": "Inferior Vena Cava",
+      "alt": [
+       "IVC"
+      ],
+      "x": 67.88,
+      "y": 41.19,
+      "w": 22.5,
+      "h": 1.94
+     },
+     {
+      "n": 9,
+      "name": "Quadratus Lumborum Muscle )",
+      "alt": [],
+      "x": 64.12,
+      "y": 48.08,
+      "w": 33.12,
+      "h": 1.85
+     },
+     {
+      "n": 10,
+      "name": "Gonadal Vessels",
+      "alt": [],
+      "x": 71.75,
+      "y": 52.67,
+      "w": 20.94,
+      "h": 1.99
+     },
+     {
+      "n": 11,
+      "name": "Iliacus Muscle",
+      "alt": [],
+      "x": 10.06,
+      "y": 63.09,
+      "w": 18.75,
+      "h": 2.03
+     },
+     {
+      "n": 12,
+      "name": "Anterior Superior iliac spine",
+      "alt": [],
+      "x": 63.94,
+      "y": 66.84,
+      "w": 33.25,
+      "h": 1.94
+     },
+     {
+      "n": 13,
+      "name": "Iliac Crest",
+      "alt": [],
+      "x": 4.75,
+      "y": 69.62,
+      "w": 14.19,
+      "h": 2.08
+     },
+     {
+      "n": 14,
+      "name": "Inguinal ligament",
+      "alt": [],
+      "x": 69.19,
+      "y": 73.07,
+      "w": 28.0,
+      "h": 2.47
+     },
+     {
+      "n": 15,
+      "name": "Psoas Major Muscle",
+      "alt": [],
+      "x": 18.5,
+      "y": 77.35,
+      "w": 23.94,
+      "h": 1.94
+     },
+     {
+      "n": 16,
+      "name": "Pubic Tubercle",
+      "alt": [],
+      "x": 13.88,
+      "y": 80.97,
+      "w": 17.75,
+      "h": 1.85
+     },
+     {
+      "n": 17,
+      "name": "Pubic Symphysis",
+      "alt": [],
+      "x": 38.44,
+      "y": 89.18,
+      "w": 23.31,
+      "h": 2.12
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "wall",
+  "en": "Chest & anterior abdominal wall",
+  "ar": "جدار الصدر والبطن الأمامي",
+  "pages": [
+   {
+    "img": "images/p23.webp",
+    "page": 23,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Internal Intercostal Muscle",
+      "alt": [],
+      "x": 19.81,
+      "y": 19.74,
+      "w": 31.13,
+      "h": 1.81
+     },
+     {
+      "n": 2,
+      "name": "External Intercostal Muscle",
+      "alt": [],
+      "x": 3.88,
+      "y": 24.55,
+      "w": 31.44,
+      "h": 1.81
+     },
+     {
+      "n": 3,
+      "name": "Pectoralis Minor Muscle",
+      "alt": [],
+      "x": 0.94,
+      "y": 28.61,
+      "w": 24.19,
+      "h": 1.55
+     },
+     {
+      "n": 4,
+      "name": "Pectoralis Major Muscle",
+      "alt": [],
+      "x": 73.0,
+      "y": 31.88,
+      "w": 26.44,
+      "h": 1.77
+     },
+     {
+      "n": 5,
+      "name": "Rectus Abdominis Muscle",
+      "alt": [],
+      "x": 65.88,
+      "y": 42.56,
+      "w": 28.88,
+      "h": 1.77
+     },
+     {
+      "n": 6,
+      "name": "External Oblique Muscle",
+      "alt": [],
+      "x": 71.31,
+      "y": 45.7,
+      "w": 27.06,
+      "h": 1.77
+     },
+     {
+      "n": 7,
+      "name": "Rectus Sheath (Anterior wall)",
+      "alt": [],
+      "x": 67.06,
+      "y": 49.8,
+      "w": 30.63,
+      "h": 1.68
+     },
+     {
+      "n": 8,
+      "name": "Tendinous Intersections",
+      "alt": [],
+      "x": 2.5,
+      "y": 51.61,
+      "w": 28.06,
+      "h": 1.85
+     },
+     {
+      "n": 9,
+      "name": "Linea Alba",
+      "alt": [],
+      "x": 68.31,
+      "y": 53.73,
+      "w": 14.25,
+      "h": 2.03
+     },
+     {
+      "n": 10,
+      "name": "Umbilicus",
+      "alt": [],
+      "x": 68.0,
+      "y": 61.1,
+      "w": 12.69,
+      "h": 1.9
+     },
+     {
+      "n": 11,
+      "name": "Internal Oblique Muscle",
+      "alt": [],
+      "x": 3.06,
+      "y": 65.83,
+      "w": 27.69,
+      "h": 1.81
+     },
+     {
+      "n": 12,
+      "name": "Pyramidalis Muscle",
+      "alt": [],
+      "x": 7.5,
+      "y": 76.78,
+      "w": 26.44,
+      "h": 2.12
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p24.webp",
+    "page": 24,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Transversus ' Thoracic Muscle",
+      "alt": [],
+      "x": 59.94,
+      "y": 32.98,
+      "w": 34.38,
+      "h": 1.85
+     },
+     {
+      "n": 2,
+      "name": "Rectus Sheath (Posterior Wall)",
+      "alt": [],
+      "x": 3.75,
+      "y": 44.64,
+      "w": 33.69,
+      "h": 1.77
+     },
+     {
+      "n": 3,
+      "name": "Diaphragm",
+      "alt": [],
+      "x": 72.75,
+      "y": 48.43,
+      "w": 14.44,
+      "h": 1.9
+     },
+     {
+      "n": 4,
+      "name": "Arcuate line",
+      "alt": [],
+      "x": 7.19,
+      "y": 57.22,
+      "w": 15.62,
+      "h": 1.94
+     },
+     {
+      "n": 5,
+      "name": "Transversus Abdominis Muscle",
+      "alt": [],
+      "x": 59.0,
+      "y": 61.94,
+      "w": 36.75,
+      "h": 1.85
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "testis",
+  "en": "Testis",
+  "ar": "الخصية",
+  "pages": [
+   {
+    "img": "images/p25.webp",
+    "page": 25,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Pampiniform plexus (Testicular Vein)",
+      "alt": [
+       "Pampiniform plexus",
+       "Testicular Vein"
+      ],
+      "x": 4.44,
+      "y": 35.41,
+      "w": 42.88,
+      "h": 1.81
+     },
+     {
+      "n": 2,
+      "name": "Vas Deferens",
+      "alt": [],
+      "x": 28.06,
+      "y": 51.92,
+      "w": 17.31,
+      "h": 1.99
+     },
+     {
+      "n": 3,
+      "name": "Testicular Artery",
+      "alt": [],
+      "x": 23.12,
+      "y": 57.09,
+      "w": 21.12,
+      "h": 1.9
+     },
+     {
+      "n": 4,
+      "name": "Tunica Vaginalis",
+      "alt": [],
+      "x": 15.44,
+      "y": 63.05,
+      "w": 20.06,
+      "h": 1.9
+     },
+     {
+      "n": 5,
+      "name": "Rete Testes",
+      "alt": [],
+      "x": 23.12,
+      "y": 67.24,
+      "w": 14.94,
+      "h": 1.94
+     },
+     {
+      "n": 6,
+      "name": "Seminiferous Tubules",
+      "alt": [],
+      "x": 15.38,
+      "y": 71.96,
+      "w": 26.12,
+      "h": 1.85
+     },
+     {
+      "n": 7,
+      "name": "Epididymis",
+      "alt": [],
+      "x": 71.06,
+      "y": 78.32,
+      "w": 13.06,
+      "h": 1.94
+     }
+    ],
+    "masks": [
+     {
+      "x": 0,
+      "y": 96.29,
+      "w": 54.88,
+      "h": 1.68
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "stomach",
+  "en": "Stomach",
+  "ar": "المعدة",
+  "pages": [
+   {
+    "img": "images/p26.webp",
+    "page": 26,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Abdominal Esophagus",
+      "alt": [],
+      "x": 34.75,
+      "y": 12.1,
+      "w": 31.13,
+      "h": 2.65
+     },
+     {
+      "n": 2,
+      "name": "Anterior Vagal Trunk",
+      "alt": [],
+      "x": 61.5,
+      "y": 14.61,
+      "w": 27.25,
+      "h": 2.34
+     },
+     {
+      "n": 3,
+      "name": "Cardiac Notch of Stomach",
+      "alt": [],
+      "x": 74.62,
+      "y": 19.12,
+      "w": 23.31,
+      "h": 1.46
+     },
+     {
+      "n": 4,
+      "name": "Incisura Angularis (Angular Notch)",
+      "alt": [
+       "Incisura Angularis",
+       "Angular Notch"
+      ],
+      "x": 5.75,
+      "y": 25.17,
+      "w": 37.19,
+      "h": 1.72
+     },
+     {
+      "n": 5,
+      "name": "Circular Muscular Layer",
+      "alt": [],
+      "x": 72.38,
+      "y": 30.91,
+      "w": 25.81,
+      "h": 1.72
+     },
+     {
+      "n": 6,
+      "name": "Pyloric Antrum",
+      "alt": [],
+      "x": 15.75,
+      "y": 31.74,
+      "w": 19.38,
+      "h": 1.9
+     },
+     {
+      "n": 7,
+      "name": "Posterior Vagal Trunk",
+      "alt": [],
+      "x": 6.62,
+      "y": 41.02,
+      "w": 26.5,
+      "h": 1.85
+     },
+     {
+      "n": 8,
+      "name": "Oblique Muscular Layer",
+      "alt": [],
+      "x": 65.75,
+      "y": 47.37,
+      "w": 26.69,
+      "h": 1.81
+     },
+     {
+      "n": 9,
+      "name": "Fundus of Stomach",
+      "alt": [],
+      "x": 2.12,
+      "y": 48.7,
+      "w": 21.0,
+      "h": 1.72
+     },
+     {
+      "n": 10,
+      "name": "Left Gastric Artery",
+      "alt": [],
+      "x": 47.88,
+      "y": 51.04,
+      "w": 21.12,
+      "h": 1.77
+     },
+     {
+      "n": 11,
+      "name": "Pylorus",
+      "alt": [],
+      "x": 68.88,
+      "y": 59.87,
+      "w": 10.75,
+      "h": 2.08
+     },
+     {
+      "n": 12,
+      "name": "Body of Stomach",
+      "alt": [],
+      "x": 68.81,
+      "y": 65.74,
+      "w": 18.5,
+      "h": 1.72
+     },
+     {
+      "n": 13,
+      "name": "Greater Omentum",
+      "alt": [],
+      "x": 33.88,
+      "y": 85.78,
+      "w": 25.12,
+      "h": 2.16
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p27.webp",
+    "page": 27,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Cardiac Sphincter (cardiac opening)",
+      "alt": [],
+      "x": 19.88,
+      "y": 22.21,
+      "w": 47.0,
+      "h": 2.08
+     },
+     {
+      "n": 2,
+      "name": "Cardiac Notch",
+      "alt": [],
+      "x": 76.94,
+      "y": 21.19,
+      "w": 16.56,
+      "h": 1.77
+     },
+     {
+      "n": 3,
+      "name": "Gastroepiploic Artery",
+      "alt": [],
+      "x": 56.44,
+      "y": 51.48,
+      "w": 27.88,
+      "h": 2.52
+     },
+     {
+      "n": 4,
+      "name": "Lesser Curvature",
+      "alt": [],
+      "x": 53.25,
+      "y": 53.69,
+      "w": 22.44,
+      "h": 2.03
+     },
+     {
+      "n": 5,
+      "name": "Incisura Angularis (Angular Notch)",
+      "alt": [],
+      "x": 51.06,
+      "y": 56.42,
+      "w": 40.62,
+      "h": 1.94
+     },
+     {
+      "n": 6,
+      "name": "Pyloric Sphincter",
+      "alt": [],
+      "x": 66.31,
+      "y": 61.37,
+      "w": 20.5,
+      "h": 1.85
+     },
+     {
+      "n": 7,
+      "name": "Rugae Area",
+      "alt": [],
+      "x": 64.19,
+      "y": 70.77,
+      "w": 16.06,
+      "h": 2.16
+     },
+     {
+      "n": 8,
+      "name": "Greater Curvature",
+      "alt": [],
+      "x": 30.63,
+      "y": 83.71,
+      "w": 22.44,
+      "h": 1.94
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "gut",
+  "en": "Intestines",
+  "ar": "الأمعاء",
+  "pages": [
+   {
+    "img": "images/p28.webp",
+    "page": 28,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Left Colic Flexure (Splenic Flexure)",
+      "alt": [
+       "Left Colic Flexure",
+       "Splenic Flexure"
+      ],
+      "x": 70.88,
+      "y": 32.19,
+      "w": 21.69,
+      "h": 3.71
+     },
+     {
+      "n": 2,
+      "name": "Haustration (Transverse Colon)",
+      "alt": [
+       "Haustration",
+       "Transverse Colon"
+      ],
+      "x": 49.62,
+      "y": 37.62,
+      "w": 36.69,
+      "h": 1.94
+     },
+     {
+      "n": 3,
+      "name": "Right Colic Flexure (Hepatic Flexure)",
+      "alt": [
+       "Right Colic Flexure",
+       "Hepatic Flexure"
+      ],
+      "x": 9.0,
+      "y": 45.47,
+      "w": 23.31,
+      "h": 3.75
+     },
+     {
+      "n": 4,
+      "name": "Haustration (Ascending Colon)",
+      "alt": [
+       "Haustration",
+       "Ascending Colon"
+      ],
+      "x": 4.12,
+      "y": 56.29,
+      "w": 34.38,
+      "h": 1.85
+     },
+     {
+      "n": 5,
+      "name": "J ejunum",
+      "alt": [],
+      "x": 20.06,
+      "y": 61.28,
+      "w": 14.31,
+      "h": 2.38
+     },
+     {
+      "n": 6,
+      "name": "Plica Circularis",
+      "alt": [],
+      "x": 23.12,
+      "y": 68.08,
+      "w": 17.62,
+      "h": 1.81
+     },
+     {
+      "n": 7,
+      "name": "Haustration (Descending Colon)",
+      "alt": [
+       "Haustration",
+       "Descending Colon"
+      ],
+      "x": 62.31,
+      "y": 70.07,
+      "w": 36.62,
+      "h": 2.74
+     },
+     {
+      "n": 8,
+      "name": "Ileum",
+      "alt": [],
+      "x": 29.75,
+      "y": 73.73,
+      "w": 10.94,
+      "h": 2.47
+     },
+     {
+      "n": 9,
+      "name": "Rectum",
+      "alt": [],
+      "x": 45.56,
+      "y": 85.39,
+      "w": 11.62,
+      "h": 2.21
+     },
+     {
+      "n": 10,
+      "name": "Sigmoid Colon",
+      "alt": [],
+      "x": 75.75,
+      "y": 87.06,
+      "w": 19.56,
+      "h": 2.12
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p29.webp",
+    "page": 29,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Appendices Epiploicae",
+      "alt": [],
+      "x": 8.69,
+      "y": 28.39,
+      "w": 28.12,
+      "h": 1.99
+     },
+     {
+      "n": 2,
+      "name": "Teniae Coli",
+      "alt": [],
+      "x": 17.19,
+      "y": 37.44,
+      "w": 14.62,
+      "h": 1.99
+     },
+     {
+      "n": 3,
+      "name": "Ileum",
+      "alt": [],
+      "x": 82.44,
+      "y": 52.54,
+      "w": 9.94,
+      "h": 2.34
+     },
+     {
+      "n": 4,
+      "name": "Ileo-cecal Valve )",
+      "alt": [],
+      "x": 13.81,
+      "y": 58.76,
+      "w": 19.81,
+      "h": 1.94
+     },
+     {
+      "n": 5,
+      "name": "Orifice (Opening) of Appendix",
+      "alt": [],
+      "x": 5.81,
+      "y": 64.55,
+      "w": 36.19,
+      "h": 1.9
+     },
+     {
+      "n": 6,
+      "name": "Cecum",
+      "alt": [
+       "caecum"
+      ],
+      "x": 18.69,
+      "y": 69.67,
+      "w": 10.12,
+      "h": 2.12
+     },
+     {
+      "n": 7,
+      "name": "Appendix",
+      "alt": [],
+      "x": 21.81,
+      "y": 81.06,
+      "w": 15.44,
+      "h": 2.34
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p30.webp",
+    "page": 30,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Inferior Mesenteric (Sigmoid Artery) )",
+      "alt": [
+       "Inferior Mesenteric",
+       "Sigmoid Artery)"
+      ],
+      "x": 37.69,
+      "y": 35.94,
+      "w": 48.88,
+      "h": 2.21
+     },
+     {
+      "n": 2,
+      "name": "Sigmoid Colon",
+      "alt": [],
+      "x": 7.25,
+      "y": 42.25,
+      "w": 22.56,
+      "h": 2.34
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p31.webp",
+    "page": 31,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Greater Omentum",
+      "alt": [],
+      "x": 46.56,
+      "y": 48.79,
+      "w": 25.81,
+      "h": 2.16
+     },
+     {
+      "n": 2,
+      "name": "Ileo-cecal Valve",
+      "alt": [],
+      "x": 15.81,
+      "y": 59.74,
+      "w": 23.0,
+      "h": 2.25
+     },
+     {
+      "n": 3,
+      "name": "Orifice of Appendix",
+      "alt": [],
+      "x": 28.25,
+      "y": 71.83,
+      "w": 26.38,
+      "h": 2.12
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "en": "Liver & gallbladder",
+  "ar": "الكبد والمرارة",
+  "pages": [
+   {
+    "img": "images/p32.webp",
+    "page": 32,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Inferior Vena Cava",
+      "alt": [
+       "IVC"
+      ],
+      "x": 37.94,
+      "y": 23.53,
+      "w": 24.06,
+      "h": 1.99
+     },
+     {
+      "n": 2,
+      "name": "Left Triangular Ligament",
+      "alt": [],
+      "x": 68.81,
+      "y": 25.21,
+      "w": 27.5,
+      "h": 1.77
+     },
+     {
+      "n": 3,
+      "name": "Left Coronary Ligament",
+      "alt": [],
+      "x": 73.62,
+      "y": 36.87,
+      "w": 23.69,
+      "h": 1.59
+     },
+     {
+      "n": 4,
+      "name": "Right lobe of liver",
+      "alt": [],
+      "x": 1.25,
+      "y": 40.09,
+      "w": 25.06,
+      "h": 2.25
+     },
+     {
+      "n": 5,
+      "name": "Right Coronary Ligament",
+      "alt": [],
+      "x": 26.0,
+      "y": 44.64,
+      "w": 30.56,
+      "h": 1.85
+     },
+     {
+      "n": 6,
+      "name": "Bare Area of Liver",
+      "alt": [],
+      "x": 34.44,
+      "y": 56.07,
+      "w": 24.5,
+      "h": 2.08
+     },
+     {
+      "n": 7,
+      "name": "Left lobe of liver",
+      "alt": [],
+      "x": 75.31,
+      "y": 62.16,
+      "w": 22.06,
+      "h": 2.12
+     },
+     {
+      "n": 8,
+      "name": "Falciform Ligament",
+      "alt": [],
+      "x": 59.81,
+      "y": 70.46,
+      "w": 24.69,
+      "h": 1.99
+     }
+    ],
+    "masks": [
+     {
+      "x": 9.81,
+      "y": 96.29,
+      "w": 51.69,
+      "h": 2.43
+     }
+    ]
+   },
+   {
+    "img": "images/p33.webp",
+    "page": 33,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Fissure for Ligamentum Teres",
+      "alt": [],
+      "x": 38.88,
+      "y": 28.04,
+      "w": 38.5,
+      "h": 2.03
+     },
+     {
+      "n": 2,
+      "name": "Quadrate lobe",
+      "alt": [],
+      "x": 30.38,
+      "y": 32.1,
+      "w": 17.69,
+      "h": 1.9
+     },
+     {
+      "n": 3,
+      "name": "Gastric Impression",
+      "alt": [],
+      "x": 63.19,
+      "y": 32.45,
+      "w": 23.88,
+      "h": 1.99
+     },
+     {
+      "n": 4,
+      "name": "Gall Bladder",
+      "alt": [],
+      "x": 8.19,
+      "y": 42.38,
+      "w": 14.5,
+      "h": 1.77
+     },
+     {
+      "n": 5,
+      "name": "Fissure for Ligamentum Venosum",
+      "alt": [],
+      "x": 55.31,
+      "y": 53.38,
+      "w": 43.31,
+      "h": 2.08
+     },
+     {
+      "n": 6,
+      "name": "Cystic Duct",
+      "alt": [],
+      "x": 14.37,
+      "y": 61.5,
+      "w": 15.5,
+      "h": 2.03
+     },
+     {
+      "n": 7,
+      "name": "Caudate lobe",
+      "alt": [],
+      "x": 63.81,
+      "y": 62.65,
+      "w": 16.56,
+      "h": 1.99
+     },
+     {
+      "n": 8,
+      "name": "Inferior Vena Cava",
+      "alt": [
+       "IVC"
+      ],
+      "x": 33.0,
+      "y": 72.41,
+      "w": 26.44,
+      "h": 2.16
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p35.webp",
+    "page": 35,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Left Hepatic Vein",
+      "alt": [],
+      "x": 29.31,
+      "y": 32.41,
+      "w": 21.69,
+      "h": 1.94
+     },
+     {
+      "n": 2,
+      "name": "Inferior Vena Cava",
+      "alt": [
+       "IVC"
+      ],
+      "x": 69.19,
+      "y": 40.35,
+      "w": 23.25,
+      "h": 1.94
+     },
+     {
+      "n": 3,
+      "name": "Portal Vein",
+      "alt": [],
+      "x": 46.81,
+      "y": 48.79,
+      "w": 11.69,
+      "h": 1.59
+     },
+     {
+      "n": 4,
+      "name": "Left Hepatic Arte",
+      "alt": [],
+      "x": 10.75,
+      "y": 56.51,
+      "w": 20.75,
+      "h": 1.72
+     },
+     {
+      "n": 5,
+      "name": "Right Hepatic Artery",
+      "alt": [],
+      "x": 10.88,
+      "y": 58.98,
+      "w": 22.31,
+      "h": 1.68
+     },
+     {
+      "n": 6,
+      "name": "Proper Hepatic Artery",
+      "alt": [],
+      "x": 72.31,
+      "y": 59.03,
+      "w": 25.25,
+      "h": 1.85
+     },
+     {
+      "n": 7,
+      "name": "Gall Bladder",
+      "alt": [],
+      "x": 6.44,
+      "y": 66.49,
+      "w": 15.81,
+      "h": 1.94
+     },
+     {
+      "n": 8,
+      "name": "Common Bile Duct",
+      "alt": [],
+      "x": 49.44,
+      "y": 69.67,
+      "w": 20.06,
+      "h": 1.72
+     },
+     {
+      "n": 9,
+      "name": "Cystic Artery",
+      "alt": [],
+      "x": 37.12,
+      "y": 74.35,
+      "w": 13.75,
+      "h": 1.63
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "vessels",
+  "en": "Aorta & inferior vena cava",
+  "ar": "الأبهر والوريد الأجوف السفلي",
+  "pages": [
+   {
+    "img": "images/p36.webp",
+    "page": 36,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Inferior Vena Cava",
+      "alt": [
+       "IVC"
+      ],
+      "x": 37.0,
+      "y": 6.4,
+      "w": 26.0,
+      "h": 2.74
+     },
+     {
+      "n": 2,
+      "name": "Middle Hepatic Vein",
+      "alt": [],
+      "x": 64.19,
+      "y": 11.52,
+      "w": 30.06,
+      "h": 2.65
+     },
+     {
+      "n": 3,
+      "name": "Right Hepatic Vein",
+      "alt": [],
+      "x": 68.19,
+      "y": 16.25,
+      "w": 26.56,
+      "h": 2.21
+     },
+     {
+      "n": 4,
+      "name": "Left Hepatic Vein",
+      "alt": [],
+      "x": 11.31,
+      "y": 18.63,
+      "w": 24.56,
+      "h": 2.21
+     },
+     {
+      "n": 5,
+      "name": "Descending Abdominal Aorta",
+      "alt": [],
+      "x": 0.81,
+      "y": 37.04,
+      "w": 35.75,
+      "h": 1.94
+     },
+     {
+      "n": 6,
+      "name": "Right Renal Vein",
+      "alt": [],
+      "x": 67.0,
+      "y": 40.22,
+      "w": 24.75,
+      "h": 2.3
+     },
+     {
+      "n": 7,
+      "name": "Left Renal Artery",
+      "alt": [],
+      "x": 3.44,
+      "y": 40.97,
+      "w": 25.62,
+      "h": 2.25
+     },
+     {
+      "n": 8,
+      "name": "Left Renal Vein",
+      "alt": [],
+      "x": 4.44,
+      "y": 47.81,
+      "w": 22.81,
+      "h": 2.25
+     },
+     {
+      "n": 9,
+      "name": "Right Renal Artery",
+      "alt": [],
+      "x": 66.44,
+      "y": 48.74,
+      "w": 27.0,
+      "h": 2.21
+     },
+     {
+      "n": 10,
+      "name": "Lumbar Veins",
+      "alt": [],
+      "x": 69.06,
+      "y": 53.69,
+      "w": 20.31,
+      "h": 2.16
+     },
+     {
+      "n": 11,
+      "name": "Lumbar Arteries",
+      "alt": [],
+      "x": 2.94,
+      "y": 54.57,
+      "w": 23.69,
+      "h": 2.16
+     },
+     {
+      "n": 12,
+      "name": "Right common iliac vein",
+      "alt": [],
+      "x": 66.88,
+      "y": 61.85,
+      "w": 30.94,
+      "h": 2.03
+     },
+     {
+      "n": 13,
+      "name": "Left common iliac vein",
+      "alt": [],
+      "x": 4.19,
+      "y": 63.36,
+      "w": 29.12,
+      "h": 1.99
+     }
+    ],
+    "masks": [
+     {
+      "x": 57.63,
+      "y": 9.09,
+      "w": 31.75,
+      "h": 2.34
+     },
+     {
+      "x": 2.98,
+      "y": 82.94,
+      "w": 55.02,
+      "h": 7.63
+     }
+    ]
+   },
+   {
+    "img": "images/p37.webp",
+    "page": 37,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Aortic Opening of Diaphragm",
+      "alt": [],
+      "x": 55.62,
+      "y": 32.19,
+      "w": 30.75,
+      "h": 1.72
+     },
+     {
+      "n": 2,
+      "name": "Celiac Trunk",
+      "alt": [],
+      "x": 69.12,
+      "y": 37.44,
+      "w": 15.19,
+      "h": 1.81
+     },
+     {
+      "n": 3,
+      "name": "Superior Mesenteric Artery",
+      "alt": [],
+      "x": 68.94,
+      "y": 42.65,
+      "w": 29.44,
+      "h": 1.81
+     },
+     {
+      "n": 4,
+      "name": "Descending abdominal aorta",
+      "alt": [],
+      "x": 62.62,
+      "y": 48.48,
+      "w": 35.94,
+      "h": 1.99
+     },
+     {
+      "n": 5,
+      "name": "Inferior vena cava",
+      "alt": [],
+      "x": 7.25,
+      "y": 49.14,
+      "w": 22.31,
+      "h": 1.9
+     },
+     {
+      "n": 6,
+      "name": "Inferior Mesenteric Artery",
+      "alt": [],
+      "x": 69.0,
+      "y": 55.19,
+      "w": 28.56,
+      "h": 1.81
+     },
+     {
+      "n": 7,
+      "name": "Right common iliac Artery",
+      "alt": [],
+      "x": 3.12,
+      "y": 62.56,
+      "w": 29.94,
+      "h": 1.81
+     },
+     {
+      "n": 8,
+      "name": "Left common iliac Artery",
+      "alt": [],
+      "x": 67.88,
+      "y": 62.3,
+      "w": 28.38,
+      "h": 1.81
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "kidney",
+  "en": "Kidney & urinary tract",
+  "ar": "الكلية والجهاز البولي",
+  "pages": [
+   {
+    "img": "images/p38.webp",
+    "page": 38,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Suprarenal gland",
+      "alt": [
+       "adrenal gland"
+      ],
+      "x": 69.06,
+      "y": 22.91,
+      "w": 24.75,
+      "h": 2.25
+     },
+     {
+      "n": 2,
+      "name": "Collecting Tubule",
+      "alt": [],
+      "x": 69.81,
+      "y": 34.08,
+      "w": 22.81,
+      "h": 2.08
+     },
+     {
+      "n": 3,
+      "name": "Interlobar Vessels (Artery +Vein)",
+      "alt": [
+       "Interlobar Vessels",
+       "Artery +Vein"
+      ],
+      "x": 59.5,
+      "y": 38.72,
+      "w": 36.44,
+      "h": 1.81
+     },
+     {
+      "n": 4,
+      "name": "Renal Artery",
+      "alt": [],
+      "x": 5.88,
+      "y": 40.18,
+      "w": 16.62,
+      "h": 1.94
+     },
+     {
+      "n": 5,
+      "name": "Renal Vein",
+      "alt": [],
+      "x": 5.75,
+      "y": 43.84,
+      "w": 15.31,
+      "h": 2.08
+     },
+     {
+      "n": 6,
+      "name": "Major Calyces",
+      "alt": [],
+      "x": 72.06,
+      "y": 44.37,
+      "w": 17.56,
+      "h": 1.99
+     },
+     {
+      "n": 7,
+      "name": "Renal Pelvis",
+      "alt": [],
+      "x": 2.94,
+      "y": 46.8,
+      "w": 16.62,
+      "h": 2.08
+     },
+     {
+      "n": 8,
+      "name": "Minor Calyces",
+      "alt": [],
+      "x": 74.69,
+      "y": 48.92,
+      "w": 17.81,
+      "h": 2.03
+     },
+     {
+      "n": 9,
+      "name": "Ureter",
+      "alt": [],
+      "x": 5.56,
+      "y": 52.67,
+      "w": 10.12,
+      "h": 2.16
+     },
+     {
+      "n": 10,
+      "name": "Renal Papilla",
+      "alt": [],
+      "x": 45.06,
+      "y": 67.15,
+      "w": 16.81,
+      "h": 1.94
+     },
+     {
+      "n": 11,
+      "name": "Pyramid in renal medulla",
+      "alt": [],
+      "x": 13.69,
+      "y": 69.62,
+      "w": 29.25,
+      "h": 1.81
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p39.webp",
+    "page": 39,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Right Suprarenal gland",
+      "alt": [
+       "right adrenal gland"
+      ],
+      "x": 8.19,
+      "y": 23.58,
+      "w": 35.88,
+      "h": 2.43
+     },
+     {
+      "n": 2,
+      "name": "Minor calyces",
+      "alt": [],
+      "x": 10.38,
+      "y": 34.04,
+      "w": 17.25,
+      "h": 1.94
+     },
+     {
+      "n": 3,
+      "name": "Right Renal Artery",
+      "alt": [],
+      "x": 68.5,
+      "y": 37.84,
+      "w": 25.81,
+      "h": 2.12
+     },
+     {
+      "n": 4,
+      "name": "Renal Cortex",
+      "alt": [],
+      "x": 7.25,
+      "y": 39.78,
+      "w": 16.19,
+      "h": 1.9
+     },
+     {
+      "n": 5,
+      "name": "Major calyces",
+      "alt": [],
+      "x": 13.44,
+      "y": 46.67,
+      "w": 17.0,
+      "h": 1.94
+     },
+     {
+      "n": 6,
+      "name": "Pyramid in renal medulla",
+      "alt": [],
+      "x": 1.31,
+      "y": 55.45,
+      "w": 30.56,
+      "h": 1.94
+     },
+     {
+      "n": 7,
+      "name": "Right Renal Vein",
+      "alt": [],
+      "x": 68.19,
+      "y": 56.91,
+      "w": 23.31,
+      "h": 2.16
+     },
+     {
+      "n": 8,
+      "name": "Renal papilla",
+      "alt": [],
+      "x": 11.88,
+      "y": 62.03,
+      "w": 17.69,
+      "h": 2.08
+     },
+     {
+      "n": 9,
+      "name": "Right Ureter",
+      "alt": [],
+      "x": 27.06,
+      "y": 74.7,
+      "w": 19.81,
+      "h": 2.43
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p40.webp",
+    "page": 40,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Superior Mesenteric Artery",
+      "alt": [],
+      "x": 54.06,
+      "y": 15.33,
+      "w": 39.62,
+      "h": 2.58
+     },
+     {
+      "n": 2,
+      "name": "Inferior vena cava",
+      "alt": [],
+      "x": 2.81,
+      "y": 40.93,
+      "w": 26.5,
+      "h": 3.19
+     },
+     {
+      "n": 3,
+      "name": "Descending abdominal aorta",
+      "alt": [],
+      "x": 60.75,
+      "y": 43.18,
+      "w": 37.75,
+      "h": 2.3
+     },
+     {
+      "n": 4,
+      "name": "Left Ureter",
+      "alt": [],
+      "x": 71.31,
+      "y": 52.18,
+      "w": 16.0,
+      "h": 2.34
+     },
+     {
+      "n": 5,
+      "name": "Right Ureter",
+      "alt": [],
+      "x": 4.38,
+      "y": 53.4,
+      "w": 16.19,
+      "h": 2.16
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "pancreas",
+  "en": "Pancreas, duodenum & spleen",
+  "ar": "البنكرياس والاثنا عشر والطحال",
+  "pages": [
+   {
+    "img": "images/p41.webp",
+    "page": 41,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Spleen",
+      "alt": [],
+      "x": 7.38,
+      "y": 16.42,
+      "w": 11.94,
+      "h": 2.52
+     },
+     {
+      "n": 2,
+      "name": "Common Bile Duct",
+      "alt": [],
+      "x": 65.81,
+      "y": 25.74,
+      "w": 25.0,
+      "h": 2.08
+     },
+     {
+      "n": 3,
+      "name": "Portal Vein",
+      "alt": [],
+      "x": 46.0,
+      "y": 27.51,
+      "w": 15.12,
+      "h": 2.03
+     },
+     {
+      "n": 4,
+      "name": "Splenic Vein",
+      "alt": [],
+      "x": 24.19,
+      "y": 34.88,
+      "w": 16.12,
+      "h": 1.99
+     },
+     {
+      "n": 5,
+      "name": "Inferior Pancreaticoduodenal Artery",
+      "alt": [],
+      "x": 56.12,
+      "y": 41.94,
+      "w": 42.06,
+      "h": 1.94
+     },
+     {
+      "n": 6,
+      "name": "Duodenum",
+      "alt": [],
+      "x": 84.12,
+      "y": 59.69,
+      "w": 15.12,
+      "h": 2.03
+     },
+     {
+      "n": 7,
+      "name": "Inferior Mesenteric Vein",
+      "alt": [],
+      "x": 19.25,
+      "y": 69.14,
+      "w": 28.12,
+      "h": 1.9
+     },
+     {
+      "n": 8,
+      "name": "Superior Mesenteric Artery",
+      "alt": [],
+      "x": 30.06,
+      "y": 72.8,
+      "w": 30.44,
+      "h": 1.81
+     },
+     {
+      "n": 9,
+      "name": "Body of Pancreas",
+      "alt": [],
+      "x": 4.0,
+      "y": 75.1,
+      "w": 23.81,
+      "h": 2.16
+     },
+     {
+      "n": 10,
+      "name": "Superior Mesenteric Vein",
+      "alt": [],
+      "x": 51.12,
+      "y": 76.42,
+      "w": 28.12,
+      "h": 1.85
+     },
+     {
+      "n": 11,
+      "name": "Head of Pancreas (Uncinate process)",
+      "alt": [
+       "Head of Pancreas",
+       "Uncinate process"
+      ],
+      "x": 50.81,
+      "y": 80.4,
+      "w": 45.75,
+      "h": 1.99
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p42.webp",
+    "page": 42,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Common bile duct",
+      "alt": [],
+      "x": 13.06,
+      "y": 28.83,
+      "w": 20.62,
+      "h": 1.77
+     },
+     {
+      "n": 2,
+      "name": "Portal vein",
+      "alt": [],
+      "x": 35.62,
+      "y": 27.86,
+      "w": 14.75,
+      "h": 2.03
+     },
+     {
+      "n": 3,
+      "name": "Notched Anterior Border of spleen",
+      "alt": [],
+      "x": 60.19,
+      "y": 29.27,
+      "w": 37.56,
+      "h": 1.81
+     },
+     {
+      "n": 4,
+      "name": "Proper hepatic artery",
+      "alt": [],
+      "x": 41.06,
+      "y": 31.79,
+      "w": 25.94,
+      "h": 1.94
+     },
+     {
+      "n": 5,
+      "name": "Hilum of spleen",
+      "alt": [],
+      "x": 63.12,
+      "y": 34.39,
+      "w": 19.75,
+      "h": 1.99
+     },
+     {
+      "n": 6,
+      "name": "First part of Duodenum",
+      "alt": [],
+      "x": 0.75,
+      "y": 36.34,
+      "w": 24.81,
+      "h": 1.68
+     },
+     {
+      "n": 7,
+      "name": "Splenic Artery",
+      "alt": [],
+      "x": 48.88,
+      "y": 38.54,
+      "w": 16.31,
+      "h": 1.81
+     },
+     {
+      "n": 8,
+      "name": "Accessory Pancreatic Duct",
+      "alt": [],
+      "x": 3.0,
+      "y": 46.53,
+      "w": 28.88,
+      "h": 1.77
+     },
+     {
+      "n": 9,
+      "name": "Second part of Duodenum",
+      "alt": [],
+      "x": 0.88,
+      "y": 60.4,
+      "w": 27.06,
+      "h": 1.63
+     },
+     {
+      "n": 10,
+      "name": "Main Pancreatic Duct",
+      "alt": [],
+      "x": 35.25,
+      "y": 66.8,
+      "w": 23.81,
+      "h": 1.77
+     },
+     {
+      "n": 11,
+      "name": "Tail of Pancreas",
+      "alt": [],
+      "x": 60.12,
+      "y": 66.67,
+      "w": 17.75,
+      "h": 1.72
+     },
+     {
+      "n": 12,
+      "name": "S uperior Mesenteric Artery",
+      "alt": [],
+      "x": 41.75,
+      "y": 72.32,
+      "w": 30.06,
+      "h": 1.85
+     },
+     {
+      "n": 13,
+      "name": "Third part of Duodenum",
+      "alt": [],
+      "x": 1.75,
+      "y": 74.0,
+      "w": 25.37,
+      "h": 1.63
+     },
+     {
+      "n": 14,
+      "name": "Superior Mesenteric Vein",
+      "alt": [],
+      "x": 15.0,
+      "y": 81.59,
+      "w": 27.88,
+      "h": 1.81
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p43.webp",
+    "page": 43,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Major Duodenal papilla",
+      "alt": [],
+      "x": 2.44,
+      "y": 54.22,
+      "w": 29.81,
+      "h": 1.99
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "sternum",
+  "en": "Sternum & costal cartilages",
+  "ar": "القص والغضاريف الضلعية",
+  "pages": [
+   {
+    "img": "images/p45.webp",
+    "page": 45,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Suprasternal Notch\" Jugular\"",
+      "alt": [],
+      "x": 19.19,
+      "y": 12.22,
+      "w": 42.94,
+      "h": 3.43
+     },
+     {
+      "n": 2,
+      "name": "1st Costal cartilage",
+      "alt": [],
+      "x": 6.62,
+      "y": 22.26,
+      "w": 33.19,
+      "h": 3.57
+     },
+     {
+      "n": 3,
+      "name": "Manubrium",
+      "alt": [],
+      "x": 64.44,
+      "y": 22.4,
+      "w": 18.19,
+      "h": 3.14
+     },
+     {
+      "n": 4,
+      "name": "Manubriosternal Joint",
+      "alt": [],
+      "x": 61.56,
+      "y": 37.18,
+      "w": 25.31,
+      "h": 6.18
+     },
+     {
+      "n": 5,
+      "name": "Internal intercostal Muscle",
+      "alt": [],
+      "x": 63.56,
+      "y": 47.46,
+      "w": 29.25,
+      "h": 6.13
+     },
+     {
+      "n": 6,
+      "name": "Body of sternum",
+      "alt": [],
+      "x": 9.5,
+      "y": 53.36,
+      "w": 15.94,
+      "h": 7.1
+     },
+     {
+      "n": 7,
+      "name": "Xiphosternal Joint",
+      "alt": [],
+      "x": 69.12,
+      "y": 58.28,
+      "w": 21.38,
+      "h": 6.37
+     },
+     {
+      "n": 8,
+      "name": "Xiphoid process",
+      "alt": [],
+      "x": 50.0,
+      "y": 81.22,
+      "w": 25.5,
+      "h": 3.24
+     },
+     {
+      "n": 9,
+      "name": "7th Costal Cartilage",
+      "alt": [],
+      "x": 4.25,
+      "y": 88.6,
+      "w": 30.56,
+      "h": 3.09
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p46.webp",
+    "page": 46,
+    "pins": [],
+    "masks": [],
+    "peeks": [
+     {
+      "n": 1,
+      "x": 56.06,
+      "y": 42.2,
+      "w": 40.69,
+      "h": 12.22
+     },
+     {
+      "n": 2,
+      "x": 60.06,
+      "y": 63.79,
+      "w": 37.25,
+      "h": 5.41
+     },
+     {
+      "n": 3,
+      "x": 59.94,
+      "y": 81.55,
+      "w": 34.69,
+      "h": 7.68
+     }
+    ]
+   },
+   {
+    "img": "images/p47.webp",
+    "page": 47,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Manubriosternal joint (sternal Angle)",
+      "alt": [],
+      "x": 44.62,
+      "y": 32.35,
+      "w": 30.44,
+      "h": 6.23
+     },
+     {
+      "n": 2,
+      "name": "Manubrium",
+      "alt": [],
+      "x": 49.56,
+      "y": 40.37,
+      "w": 18.0,
+      "h": 2.99
+     },
+     {
+      "n": 3,
+      "name": "Suprasternal Notch (Jugular)",
+      "alt": [],
+      "x": 46.19,
+      "y": 55.77,
+      "w": 36.56,
+      "h": 2.85
+     },
+     {
+      "n": 4,
+      "name": "1st Costal Cartilage",
+      "alt": [],
+      "x": 47.94,
+      "y": 61.81,
+      "w": 32.19,
+      "h": 3.38
+     },
+     {
+      "n": 5,
+      "name": "2nd Costal Cartilage",
+      "alt": [],
+      "x": 47.25,
+      "y": 66.73,
+      "w": 33.19,
+      "h": 3.24
+     },
+     {
+      "n": 6,
+      "name": "Body of Sternum",
+      "alt": [],
+      "x": 47.38,
+      "y": 71.95,
+      "w": 25.87,
+      "h": 3.09
+     },
+     {
+      "n": 7,
+      "name": "Costal Cartilaginous plate",
+      "alt": [],
+      "x": 3.44,
+      "y": 76.34,
+      "w": 39.0,
+      "h": 3.09
+     },
+     {
+      "n": 8,
+      "name": "Xiphosternal joint",
+      "alt": [],
+      "x": 50.94,
+      "y": 77.98,
+      "w": 21.56,
+      "h": 2.8
+     },
+     {
+      "n": 9,
+      "name": "Xiphoid process",
+      "alt": [],
+      "x": 50.94,
+      "y": 79.82,
+      "w": 21.56,
+      "h": 4.1
+     },
+     {
+      "n": 10,
+      "name": "8th costal cartilage",
+      "alt": [],
+      "x": 52.81,
+      "y": 84.84,
+      "w": 24.88,
+      "h": 2.85
+     },
+     {
+      "n": 11,
+      "name": "9th costal cartilage",
+      "alt": [],
+      "x": 52.81,
+      "y": 87.16,
+      "w": 24.88,
+      "h": 2.85
+     },
+     {
+      "n": 12,
+      "name": "10th costal cartilage",
+      "alt": [],
+      "x": 52.81,
+      "y": 89.52,
+      "w": 24.88,
+      "h": 2.85
+     },
+     {
+      "n": 13,
+      "name": "Floating Rib",
+      "alt": [],
+      "x": 52.06,
+      "y": 94.93,
+      "w": 21.0,
+      "h": 3.52
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p48.webp",
+    "page": 48,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Costal Cartilage",
+      "alt": [],
+      "x": 35.75,
+      "y": 7.24,
+      "w": 27.5,
+      "h": 3.38
+     },
+     {
+      "n": 2,
+      "name": "1st Costal Cartilage",
+      "alt": [],
+      "x": 24.88,
+      "y": 14.34,
+      "w": 10.94,
+      "h": 5.75
+     },
+     {
+      "n": 3,
+      "name": "2nd Costal Cartilage",
+      "alt": [],
+      "x": 25.62,
+      "y": 24.72,
+      "w": 10.44,
+      "h": 4.44
+     },
+     {
+      "n": 4,
+      "name": "3rd Costal Cartilage",
+      "alt": [],
+      "x": 26.12,
+      "y": 34.09,
+      "w": 10.19,
+      "h": 4.78
+     },
+     {
+      "n": 5,
+      "name": "4th Costal Cartilage",
+      "alt": [],
+      "x": 26.38,
+      "y": 42.06,
+      "w": 9.5,
+      "h": 4.39
+     },
+     {
+      "n": 6,
+      "name": "5th Costal Cartilage",
+      "alt": [],
+      "x": 73.0,
+      "y": 46.35,
+      "w": 9.88,
+      "h": 4.64
+     },
+     {
+      "n": 7,
+      "name": "6th Costal Cartilage",
+      "alt": [],
+      "x": 74.62,
+      "y": 52.05,
+      "w": 9.94,
+      "h": 4.59
+     },
+     {
+      "n": 8,
+      "name": "7th Costal Cartilage",
+      "alt": [],
+      "x": 34.94,
+      "y": 60.16,
+      "w": 10.69,
+      "h": 5.17
+     },
+     {
+      "n": 9,
+      "name": "8th Costal Cartilage",
+      "alt": [],
+      "x": 28.0,
+      "y": 66.59,
+      "w": 11.19,
+      "h": 5.17
+     },
+     {
+      "n": 10,
+      "name": "9th Costal Cartilage",
+      "alt": [],
+      "x": 72.31,
+      "y": 69.05,
+      "w": 11.25,
+      "h": 5.12
+     },
+     {
+      "n": 11,
+      "name": "10th Costal Cartilage",
+      "alt": [],
+      "x": 7.31,
+      "y": 72.53,
+      "w": 13.19,
+      "h": 4.97
+     },
+     {
+      "n": 12,
+      "name": "Costal Cartilaginous plate (Costal margin)",
+      "alt": [],
+      "x": 27.5,
+      "y": 88.36,
+      "w": 42.44,
+      "h": 6.66
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "ribs",
+  "en": "Ribs",
+  "ar": "الأضلاع",
+  "pages": [
+   {
+    "img": "images/p49.webp",
+    "page": 49,
+    "pins": [
+     {
+      "n": 1,
+      "name": "First rib",
+      "alt": [],
+      "x": 45.38,
+      "y": 51.13,
+      "w": 29.31,
+      "h": 3.48
+     }
+    ],
+    "masks": [
+     {
+      "x": 31.31,
+      "y": 18.69,
+      "w": 45.5,
+      "h": 4.15
+     }
+    ]
+   },
+   {
+    "img": "images/p50.webp",
+    "page": 50,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Head of 1st Rib",
+      "alt": [],
+      "x": 52.0,
+      "y": 31.72,
+      "w": 33.75,
+      "h": 4.54
+     },
+     {
+      "n": 2,
+      "name": "Neck of 1st Rib",
+      "alt": [],
+      "x": 53.81,
+      "y": 63.21,
+      "w": 30.06,
+      "h": 3.96
+     },
+     {
+      "n": 3,
+      "name": "Tubercle of 1st Rib",
+      "alt": [],
+      "x": 38.69,
+      "y": 88.41,
+      "w": 39.69,
+      "h": 4.44
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p51.webp",
+    "page": 51,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Neck of 1st Rib",
+      "alt": [],
+      "x": 44.5,
+      "y": 22.21,
+      "w": 30.75,
+      "h": 4.1
+     },
+     {
+      "n": 2,
+      "name": "Head of 1st Rib",
+      "alt": [],
+      "x": 52.69,
+      "y": 38.05,
+      "w": 28.5,
+      "h": 3.77
+     },
+     {
+      "n": 3,
+      "name": "Tubercle of 1st Rib",
+      "alt": [],
+      "x": 2.19,
+      "y": 52.97,
+      "w": 31.25,
+      "h": 3.48
+     },
+     {
+      "n": 4,
+      "name": "Scalene Tubercle",
+      "alt": [],
+      "x": 44.06,
+      "y": 54.61,
+      "w": 29.75,
+      "h": 3.48
+     },
+     {
+      "n": 5,
+      "name": "Subclavian Vein Groove",
+      "alt": [],
+      "x": 53.75,
+      "y": 73.54,
+      "w": 26.19,
+      "h": 6.57
+     },
+     {
+      "n": 6,
+      "name": "Subclavian Artery Groove",
+      "alt": [],
+      "x": 45.0,
+      "y": 83.97,
+      "w": 29.88,
+      "h": 6.52
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p52.webp",
+    "page": 52,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Angle of Typical Rib",
+      "alt": [],
+      "x": 6.44,
+      "y": 35.3,
+      "w": 20.94,
+      "h": 7.39
+     },
+     {
+      "n": 2,
+      "name": "Tubercle of Typical Rib",
+      "alt": [],
+      "x": 45.88,
+      "y": 54.08,
+      "w": 22.19,
+      "h": 7.44
+     },
+     {
+      "n": 3,
+      "name": "Neck of Typical Rib",
+      "alt": [],
+      "x": 70.88,
+      "y": 64.12,
+      "w": 21.06,
+      "h": 7.39
+     },
+     {
+      "n": 4,
+      "name": "Head of Typical Rib",
+      "alt": [],
+      "x": 31.87,
+      "y": 86.53,
+      "w": 17.31,
+      "h": 6.08
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p53.webp",
+    "page": 53,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Head of typical Rib",
+      "alt": [],
+      "x": 24.69,
+      "y": 44.28,
+      "w": 33.19,
+      "h": 3.52
+     },
+     {
+      "n": 2,
+      "name": "Tubercle of typical Rib",
+      "alt": [],
+      "x": 75.25,
+      "y": 60.31,
+      "w": 21.12,
+      "h": 7.0
+     },
+     {
+      "n": 3,
+      "name": "Neck of typical Rib",
+      "alt": [],
+      "x": 19.75,
+      "y": 64.61,
+      "w": 32.81,
+      "h": 3.57
+     },
+     {
+      "n": 4,
+      "name": "Subcostal Groove",
+      "alt": [],
+      "x": 26.5,
+      "y": 73.59,
+      "w": 29.06,
+      "h": 3.28
+     },
+     {
+      "n": 5,
+      "name": "Angle of typical Rib",
+      "alt": [],
+      "x": 72.0,
+      "y": 77.26,
+      "w": 20.06,
+      "h": 7.29
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p54.webp",
+    "page": 54,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Head of Typical Rib",
+      "alt": [],
+      "x": 44.31,
+      "y": 40.13,
+      "w": 33.31,
+      "h": 3.52
+     },
+     {
+      "n": 2,
+      "name": "Neck of Typical Rib",
+      "alt": [],
+      "x": 5.06,
+      "y": 41.33,
+      "w": 33.0,
+      "h": 3.48
+     },
+     {
+      "n": 3,
+      "name": "Tubercle of Typical Rib",
+      "alt": [],
+      "x": 4.12,
+      "y": 72.43,
+      "w": 36.38,
+      "h": 3.33
+     },
+     {
+      "n": 4,
+      "name": "Angle of Typical Rib",
+      "alt": [],
+      "x": 42.25,
+      "y": 89.81,
+      "w": 36.25,
+      "h": 3.72
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "vertebra",
+  "en": "Thoracic vertebra",
+  "ar": "الفقرة الصدرية",
+  "pages": [
+   {
+    "img": "images/p55.webp",
+    "page": 55,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Spinous process",
+      "alt": [],
+      "x": 59.94,
+      "y": 21.1,
+      "w": 33.06,
+      "h": 4.01
+     },
+     {
+      "n": 2,
+      "name": "Transverse process",
+      "alt": [],
+      "x": 0.88,
+      "y": 33.99,
+      "w": 34.94,
+      "h": 3.67
+     },
+     {
+      "n": 3,
+      "name": "Transverse process",
+      "alt": [],
+      "x": 63.75,
+      "y": 51.09,
+      "w": 34.88,
+      "h": 3.67
+     },
+     {
+      "n": 4,
+      "name": "Body of the thoracic vertebrae",
+      "alt": [],
+      "x": 7.12,
+      "y": 70.5,
+      "w": 55.31,
+      "h": 3.77
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p56.webp",
+    "page": 56,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Body of thoracic vertebrae",
+      "alt": [],
+      "x": 46.44,
+      "y": 33.56,
+      "w": 50.69,
+      "h": 3.96
+     },
+     {
+      "n": 2,
+      "name": "Vertebral foramen",
+      "alt": [],
+      "x": 61.0,
+      "y": 50.31,
+      "w": 34.31,
+      "h": 3.86
+     },
+     {
+      "n": 3,
+      "name": "Transverse process",
+      "alt": [],
+      "x": 61.62,
+      "y": 61.76,
+      "w": 34.56,
+      "h": 3.62
+     },
+     {
+      "n": 4,
+      "name": "Transverse process",
+      "alt": [],
+      "x": 3.38,
+      "y": 62.29,
+      "w": 34.56,
+      "h": 3.57
+     },
+     {
+      "n": 5,
+      "name": "Lamina",
+      "alt": [],
+      "x": 53.5,
+      "y": 70.3,
+      "w": 14.62,
+      "h": 3.77
+     },
+     {
+      "n": 6,
+      "name": "Spinous process",
+      "alt": [],
+      "x": 10.38,
+      "y": 77.35,
+      "w": 33.69,
+      "h": 4.1
+     }
+    ],
+    "masks": []
+   },
+   {
+    "img": "images/p57.webp",
+    "page": 57,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Vertebral foramen",
+      "alt": [],
+      "x": 31.69,
+      "y": 30.42,
+      "w": 57.44,
+      "h": 4.39
+     }
+    ],
+    "masks": [
+     {
+      "x": 47.31,
+      "y": 81.8,
+      "w": 43.31,
+      "h": 6.23
+     }
+    ]
+   },
+   {
+    "img": "images/p58.webp",
+    "page": 58,
+    "pins": [
+     {
+      "n": 1,
+      "name": "Superior articular process",
+      "alt": [],
+      "x": 55.31,
+      "y": 31.0,
+      "w": 42.12,
+      "h": 3.28
+     },
+     {
+      "n": 2,
+      "name": "Transverse process",
+      "alt": [],
+      "x": 2.06,
+      "y": 33.94,
+      "w": 22.0,
+      "h": 7.63
+     },
+     {
+      "n": 3,
+      "name": "Superior costal facet",
+      "alt": [],
+      "x": 57.38,
+      "y": 39.11,
+      "w": 33.56,
+      "h": 3.38
+     },
+     {
+      "n": 4,
+      "name": "Body of thoracic vertebrae",
+      "alt": [],
+      "x": 70.69,
+      "y": 48.09,
+      "w": 27.19,
+      "h": 6.62
+     },
+     {
+      "n": 5,
+      "name": "Inferior costal facet",
+      "alt": [],
+      "x": 45.5,
+      "y": 65.23,
+      "w": 33.31,
+      "h": 3.48
+     },
+     {
+      "n": 6,
+      "name": "Inferior articular process",
+      "alt": [],
+      "x": 1.81,
+      "y": 66.49,
+      "w": 17.31,
+      "h": 10.96
+     },
+     {
+      "n": 7,
+      "name": "Inferior vertebral notch",
+      "alt": [],
+      "x": 67.94,
+      "y": 77.69,
+      "w": 26.81,
+      "h": 6.28
+     },
+     {
+      "n": 8,
+      "name": "Spinous process",
+      "alt": [],
+      "x": 41.19,
+      "y": 87.4,
+      "w": 31.81,
+      "h": 3.81
+     }
+    ],
+    "masks": []
+   }
+  ]
+ },
+ {
+  "id": "xray",
+  "en": "X-ray",
+  "ar": "الأشعة (X-ray)",
+  "pages": []
+ }
+]
