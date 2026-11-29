@@ -37,7 +37,7 @@
      },
      {
       "n": 4,
-      "name": "Superior lobe of Right lung)",
+      "name": "Superior lobe of Right lung",
       "alt": [],
       "x": 7.69,
       "y": 38.88,
@@ -125,7 +125,7 @@
     "pins": [
      {
       "n": 1,
-      "name": "Superior lobe of Right lung )",
+      "name": "Superior lobe of Right lung",
       "alt": [],
       "x": 1.69,
       "y": 41.24,
@@ -152,7 +152,7 @@
      },
      {
       "n": 4,
-      "name": "Horizontal Fissure of Right lung)",
+      "name": "Horizontal Fissure of Right lung",
       "alt": [],
       "x": 1.25,
       "y": 58.9,
@@ -636,7 +636,7 @@
      },
      {
       "n": 2,
-      "name": "Right Coronary Artery )",
+      "name": "Right Coronary Artery",
       "alt": [],
       "x": 56.25,
       "y": 27.68,
@@ -654,7 +654,7 @@
      },
      {
       "n": 4,
-      "name": "Superior Vena Cava )",
+      "name": "Superior Vena Cava",
       "alt": [
        "SVC"
       ],
@@ -1146,46 +1146,46 @@
       "n": 1,
       "name": "Right Lymphatic Duct",
       "alt": [],
-      "x": 7.19,
-      "y": 31.96,
-      "w": 27.56,
-      "h": 1.99
+      "x": 7.11,
+      "y": 31.9,
+      "w": 27.79,
+      "h": 2.12
      },
      {
       "n": 2,
-      "name": "Right Vagu s Nerve",
+      "name": "Right Vagus Nerve",
       "alt": [],
-      "x": 28.56,
-      "y": 41.63,
-      "w": 22.69,
-      "h": 1.9
+      "x": 28.57,
+      "y": 41.56,
+      "w": 22.79,
+      "h": 2.02
      },
      {
       "n": 3,
       "name": "Arch of Azygos",
       "alt": [],
-      "x": 14.81,
-      "y": 44.28,
-      "w": 16.56,
-      "h": 1.77
+      "x": 14.75,
+      "y": 44.26,
+      "w": 16.75,
+      "h": 1.87
      },
      {
       "n": 4,
       "name": "Right Phrenic Nerve",
       "alt": [],
-      "x": 67.75,
-      "y": 44.46,
-      "w": 24.69,
-      "h": 1.9
+      "x": 67.67,
+      "y": 44.4,
+      "w": 24.88,
+      "h": 2.02
      },
      {
       "n": 5,
       "name": "Right Main Bronchus",
       "alt": [],
-      "x": 71.06,
-      "y": 49.32,
-      "w": 22.19,
-      "h": 1.68
+      "x": 71.0,
+      "y": 49.31,
+      "w": 22.31,
+      "h": 1.73
      },
      {
       "n": 6,
@@ -1194,48 +1194,57 @@
        "Right Sympathetic Trunk",
        "Chain"
       ],
-      "x": 1.94,
-      "y": 51.61,
-      "w": 36.31,
-      "h": 1.77
+      "x": 1.9,
+      "y": 51.56,
+      "w": 36.47,
+      "h": 1.87
      },
      {
       "n": 7,
       "name": "Right Pulmonary Artery",
       "alt": [],
-      "x": 71.25,
-      "y": 52.94,
-      "w": 27.25,
-      "h": 4.15
+      "x": 71.21,
+      "y": 52.89,
+      "w": 27.38,
+      "h": 1.97
      },
      {
       "n": 8,
-      "name": "Thoracic Duct",
+      "name": "Right Pulmonary Vein",
       "alt": [],
-      "x": 12.06,
-      "y": 55.67,
-      "w": 17.44,
-      "h": 1.85
+      "x": 71.83,
+      "y": 55.24,
+      "w": 25.22,
+      "h": 1.92
      },
      {
       "n": 9,
-      "name": "Azygos Vein",
+      "name": "Thoracic Duct",
       "alt": [],
-      "x": 12.12,
-      "y": 59.25,
-      "w": 15.12,
-      "h": 1.9
+      "x": 11.97,
+      "y": 55.64,
+      "w": 17.65,
+      "h": 1.97
      },
      {
       "n": 10,
+      "name": "Azygos Vein",
+      "alt": [],
+      "x": 12.04,
+      "y": 59.22,
+      "w": 15.36,
+      "h": 2.02
+     },
+     {
+      "n": 11,
       "name": "Inferior Vena Cava",
       "alt": [
        "IVC"
       ],
-      "x": 6.5,
-      "y": 62.91,
-      "w": 21.69,
-      "h": 1.85
+      "x": 6.42,
+      "y": 62.84,
+      "w": 21.89,
+      "h": 2.02
      }
     ],
     "masks": []
@@ -1264,7 +1273,7 @@
      },
      {
       "n": 3,
-      "name": "Left S pathetic Trunk",
+      "name": "Left Sympathetic Trunk",
       "alt": [],
       "x": 50.31,
       "y": 51.13,
@@ -1706,7 +1715,7 @@
      },
      {
       "n": 7,
-      "name": "Left Gonadal Vein)",
+      "name": "Left Gonadal Vein",
       "alt": [],
       "x": 69.12,
       "y": 44.99,
@@ -1868,7 +1877,7 @@
      },
      {
       "n": 9,
-      "name": "Quadratus Lumborum Muscle )",
+      "name": "Quadratus Lumborum Muscle",
       "alt": [],
       "x": 64.12,
       "y": 48.08,
@@ -2485,7 +2494,7 @@
      },
      {
       "n": 5,
-      "name": "J ejunum",
+      "name": "Jejunum",
       "alt": [],
       "x": 20.06,
       "y": 61.28,
@@ -2576,7 +2585,7 @@
      },
      {
       "n": 4,
-      "name": "Ileo-cecal Valve )",
+      "name": "Ileo-cecal Valve",
       "alt": [],
       "x": 13.81,
       "y": 58.76,
@@ -2621,10 +2630,10 @@
     "pins": [
      {
       "n": 1,
-      "name": "Inferior Mesenteric (Sigmoid Artery) )",
+      "name": "Inferior Mesenteric (Sigmoid Artery)",
       "alt": [
        "Inferior Mesenteric",
-       "Sigmoid Artery)"
+       "Sigmoid Artery"
       ],
       "x": 37.69,
       "y": 35.94,
@@ -3649,7 +3658,7 @@
      },
      {
       "n": 12,
-      "name": "S uperior Mesenteric Artery",
+      "name": "Superior Mesenteric Artery",
       "alt": [],
       "x": 41.75,
       "y": 72.32,
@@ -4540,4 +4549,4 @@
   "ar": "الأشعة (X-ray)",
   "pages": []
  }
-]
+      ]
